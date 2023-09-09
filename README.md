@@ -1,5 +1,5 @@
 # Gamma Age
-Gamma Age is a post-apocalyptic RPG module for Neverwinter Nights set on Gamma Terra.
+Gamma Age is a post-apocalyptic RPG persistent world module for Neverwinter Nights set on Gamma Terra.
 
 ### Features:
 28+ genotypes (races)
