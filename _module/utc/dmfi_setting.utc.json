@@ -61,10 +61,10 @@
     "value": ""
   },
   "Description": {
-    "id": 12813,
     "type": "cexolocstring",
     "value": {
-      "0": ""
+      "0": "",
+      "id": 12813
     }
   },
   "Dex": {
@@ -110,10 +110,10 @@
     ]
   },
   "FirstName": {
-    "id": 12814,
     "type": "cexolocstring",
     "value": {
-      "0": "Settings Adjuster"
+      "0": "Settings Adjuster",
+      "id": 12814
     }
   },
   "fortbonus": {

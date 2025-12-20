@@ -129,10 +129,10 @@
     "value": 7
   },
   "LocalizedName": {
-    "id": 12844,
     "type": "cexolocstring",
     "value": {
-      "0": "Chain Shirt, Small"
+      "0": "Chain Shirt, Small",
+      "id": 12844
     }
   },
   "Metal1Color": {

@@ -61,10 +61,10 @@
     "value": ""
   },
   "Description": {
-    "id": 84405,
     "type": "cexolocstring",
     "value": {
-      "0": "Cybohunters are the weakest and most common of all known Hunter robots. They were used to track down dangerous enemies, such as escaped prisoners and fugitives during the Social Wars. They track fleeing characters using special sensors, and kill with all of the special weapons and functions at their command."
+      "0": "Cybohunters are the weakest and most common of all known Hunter robots. They were used to track down dangerous enemies, such as escaped prisoners and fugitives during the Social Wars. They track fleeing characters using special sensors, and kill with all of the special weapons and functions at their command.",
+      "id": 84405
     }
   },
   "Dex": {
@@ -118,10 +118,10 @@
     ]
   },
   "FirstName": {
-    "id": 90392,
     "type": "cexolocstring",
     "value": {
-      "0": "Cybohunter Robot"
+      "0": "Cybohunter Robot",
+      "id": 90392
     }
   },
   "fortbonus": {

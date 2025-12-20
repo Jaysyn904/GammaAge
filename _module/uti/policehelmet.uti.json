@@ -53,10 +53,10 @@
     "value": 36
   },
   "LocalizedName": {
-    "id": 84264,
     "type": "cexolocstring",
     "value": {
-      "0": "Police Helmet"
+      "0": "Police Helmet",
+      "id": 84264
     }
   },
   "Metal1Color": {

@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13156,
     "type": "cexolocstring",
     "value": {
-      "0": "Ba'muten Carpace"
+      "0": "Ba'muten Carpace",
+      "id": 13156
     }
   },
   "ModelPart1": {

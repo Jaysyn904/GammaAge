@@ -61,10 +61,10 @@
     "value": ""
   },
   "Description": {
-    "id": 84403,
     "type": "cexolocstring",
     "value": {
-      "0": ""
+      "0": "",
+      "id": 84403
     }
   },
   "Dex": {
@@ -153,10 +153,10 @@
     ]
   },
   "FirstName": {
-    "id": 90403,
     "type": "cexolocstring",
     "value": {
-      "0": "Sreelon"
+      "0": "Sreelon",
+      "id": 90403
     }
   },
   "fortbonus": {

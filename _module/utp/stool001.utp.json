@@ -33,10 +33,10 @@
     "value": 15
   },
   "Description": {
-    "id": 14737,
     "type": "cexolocstring",
     "value": {
-      "0": "One leg seems slightly loose. You wonder how long the stool will last."
+      "0": "One leg seems slightly loose. You wonder how long the stool will last.",
+      "id": 14737
     }
   },
   "DisarmDC": {
@@ -84,10 +84,10 @@
     "value": 0
   },
   "LocName": {
-    "id": 5825,
     "type": "cexolocstring",
     "value": {
-      "0": "Stool"
+      "0": "Stool",
+      "id": 5825
     }
   },
   "OnClick": {

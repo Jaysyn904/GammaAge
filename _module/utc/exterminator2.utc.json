@@ -61,10 +61,10 @@
     "value": ""
   },
   "Description": {
-    "id": 84405,
     "type": "cexolocstring",
     "value": {
-      "0": ""
+      "0": "",
+      "id": 84405
     }
   },
   "Dex": {
@@ -118,10 +118,10 @@
     ]
   },
   "FirstName": {
-    "id": 90392,
     "type": "cexolocstring",
     "value": {
-      "0": "Exterminator"
+      "0": "Exterminator",
+      "id": 90392
     }
   },
   "fortbonus": {

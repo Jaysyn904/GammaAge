@@ -2,7 +2,6 @@
 /// @brief An advanced plugin that exposes additional tileset and tile properties and allows builders to override the tiles of an area created with CreateArea().
 /// @{
 /// @file nwnx_tileset.nss
-#include "nwnx"
 
 const string NWNX_Tileset = "NWNX_Tileset"; ///< @private
 
@@ -95,11 +94,12 @@ string NWNX_Tileset_GetTilesetCrosser(string sTileset, int nIndex);
 /// @return A NWNX_Tileset_TilesetGroupData struct.
 struct NWNX_Tileset_TilesetGroupData NWNX_Tileset_GetTilesetGroupData(string sTileset, int nIndex);
 
-/// @brief Get tile ID of the tile at nIndex.
-/// @note NWNX_Tileset_GetTilesetGroupData() needs to be called first.
-/// @param nIndex The index of the tile. Range: (NWNX_Tileset_TilesetGroupData.nRows * NWNX_Tileset_TilesetGroupData.nColumns) > nIndex >= 0
+/// @brief Get the tile ID at nTileIndex in nGroupIndex of sTileset.
+/// @param sTileset The tileset.
+/// @param nGroupIndex The index of the group. Range: NWNX_Tileset_TilesetData.nNumGroups > nGroupIndex >= 0
+/// @param nTileIndex The index of the tile. Range: (NWNX_Tileset_TilesetGroupData.nRows * NWNX_Tileset_TilesetGroupData.nColumns) > nTileIndex >= 0
 /// @return The tile ID or 0 on error.
-int NWNX_Tileset_GetTilesetGroupTile(int nIndex);
+int NWNX_Tileset_GetTilesetGroupTile(string sTileset, int nGroupIndex, int nTileIndex);
 
 /// @brief Get the model name of a tile in sTileset.
 /// @param sTileset The tileset.
@@ -165,207 +165,160 @@ void NWNX_Tileset_DeleteOverrideTileData(string sOverrideName, int nIndex);
 
 struct NWNX_Tileset_TilesetData NWNX_Tileset_GetTilesetData(string sTileset)
 {
-    string sFunc = "GetTilesetData";
-
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sTileset);
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
-
+    NWNXPushString(sTileset);
+    NWNXCall(NWNX_Tileset, "GetTilesetData");
     struct NWNX_Tileset_TilesetData str;
-    str.bHasHeightTransition = NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
-    str.bInterior = NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
-    str.sUnlocalizedName = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-    str.nDisplayNameStrRef = NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
-    str.sFloorTerrain = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-    str.sDefaultTerrain = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-    str.sBorderTerrain = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-    str.nNumGroups = NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
-    str.nNumCrossers = NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
-    str.nNumTerrain = NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
-    str.fHeightTransition = NWNX_GetReturnValueFloat(NWNX_Tileset, sFunc);
-    str.nNumTileData = NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
-
+    str.bHasHeightTransition = NWNXPopInt();
+    str.bInterior = NWNXPopInt();
+    str.sUnlocalizedName = NWNXPopString();
+    str.nDisplayNameStrRef = NWNXPopInt();
+    str.sFloorTerrain = NWNXPopString();
+    str.sDefaultTerrain = NWNXPopString();
+    str.sBorderTerrain = NWNXPopString();
+    str.nNumGroups = NWNXPopInt();
+    str.nNumCrossers = NWNXPopInt();
+    str.nNumTerrain = NWNXPopInt();
+    str.fHeightTransition = NWNXPopFloat();
+    str.nNumTileData = NWNXPopInt();
     return str;
 }
 
 string NWNX_Tileset_GetTilesetTerrain(string sTileset, int nIndex)
 {
-    string sFunc = "GetTilesetTerrain";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nIndex);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sTileset);
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
-
-    return NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
+    NWNXPushInt(nIndex);
+    NWNXPushString(sTileset);
+    NWNXCall(NWNX_Tileset, "GetTilesetTerrain");
+    return NWNXPopString();
 }
 
 string NWNX_Tileset_GetTilesetCrosser(string sTileset, int nIndex)
 {
-    string sFunc = "GetTilesetCrosser";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nIndex);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sTileset);
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
-
-    return NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
+    NWNXPushInt(nIndex);
+    NWNXPushString(sTileset);
+    NWNXCall(NWNX_Tileset, "GetTilesetCrosser");
+    return NWNXPopString();
 }
 
 struct NWNX_Tileset_TilesetGroupData NWNX_Tileset_GetTilesetGroupData(string sTileset, int nIndex)
 {
-    string sFunc = "GetTilesetGroupData";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nIndex);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sTileset);
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
-
+    NWNXPushInt(nIndex);
+    NWNXPushString(sTileset);
+    NWNXCall(NWNX_Tileset, "GetTilesetGroupData");
     struct NWNX_Tileset_TilesetGroupData str;
-    str.nColumns = NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
-    str.nRows = NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
-    str.nStrRef = NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
-    str.sName = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-
+    str.nColumns = NWNXPopInt();
+    str.nRows = NWNXPopInt();
+    str.nStrRef = NWNXPopInt();
+    str.sName = NWNXPopString();
     return str;
 }
 
-int NWNX_Tileset_GetTilesetGroupTile(int nIndex)
+int NWNX_Tileset_GetTilesetGroupTile(string sTileset, int nGroupIndex, int nTileIndex)
 {
-    string sFunc = "GetTilesetGroupTile";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nIndex);
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
-
-    return NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
+    NWNXPushInt(nTileIndex);
+    NWNXPushInt(nGroupIndex);
+    NWNXPushString(sTileset);
+    NWNXCall(NWNX_Tileset, "GetTilesetGroupTile");
+    return NWNXPopInt();
 }
 
 string NWNX_Tileset_GetTileModel(string sTileset, int nTileID)
 {
-    string sFunc = "GetTileModel";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nTileID);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sTileset);
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
-
-    return NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
+    NWNXPushInt(nTileID);
+    NWNXPushString(sTileset);
+    NWNXCall(NWNX_Tileset, "GetTileModel");
+    return NWNXPopString();
 }
 
 string NWNX_Tileset_GetTileMinimapTexture(string sTileset, int nTileID)
 {
-    string sFunc = "GetTileMinimapTexture";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nTileID);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sTileset);
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
-
-    return NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
+    NWNXPushInt(nTileID);
+    NWNXPushString(sTileset);
+    NWNXCall(NWNX_Tileset, "GetTileMinimapTexture");
+    return NWNXPopString();
 }
 
 struct NWNX_Tileset_TileEdgesAndCorners NWNX_Tileset_GetTileEdgesAndCorners(string sTileset, int nTileID)
 {
-    string sFunc = "GetTileEdgesAndCorners";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nTileID);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sTileset);
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
-
+    NWNXPushInt(nTileID);
+    NWNXPushString(sTileset);
+    NWNXCall(NWNX_Tileset, "GetTileEdgesAndCorners");
     struct NWNX_Tileset_TileEdgesAndCorners str;
-    str.sLeft = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-    str.sBottomLeft = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-    str.sBottom = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-    str.sBottomRight = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-    str.sRight = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-    str.sTopRight = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-    str.sTop = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-    str.sTopLeft = NWNX_GetReturnValueString(NWNX_Tileset, sFunc);
-
+    str.sLeft = NWNXPopString();
+    str.sBottomLeft = NWNXPopString();
+    str.sBottom = NWNXPopString();
+    str.sBottomRight = NWNXPopString();
+    str.sRight = NWNXPopString();
+    str.sTopRight = NWNXPopString();
+    str.sTop = NWNXPopString();
+    str.sTopLeft = NWNXPopString();
     return str;
 }
 
 int NWNX_Tileset_GetTileNumDoors(string sTileset, int nTileID)
 {
-    string sFunc = "GetTileNumDoors";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nTileID);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sTileset);
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
-
-    return NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
+    NWNXPushInt(nTileID);
+    NWNXPushString(sTileset);
+    NWNXCall(NWNX_Tileset, "GetTileNumDoors");
+    return NWNXPopInt();
 }
 
 struct NWNX_Tileset_TileDoorData NWNX_Tileset_GetTileDoorData(string sTileset, int nTileID, int nIndex = 0)
 {
-    string sFunc = "GetTileDoorData";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nIndex);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nTileID);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sTileset);
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
-
+    NWNXPushInt(nIndex);
+    NWNXPushInt(nTileID);
+    NWNXPushString(sTileset);
+    NWNXCall(NWNX_Tileset, "GetTileDoorData");
     struct NWNX_Tileset_TileDoorData str;
-    str.fOrientation = NWNX_GetReturnValueFloat(NWNX_Tileset, sFunc);
-    str.fZ = NWNX_GetReturnValueFloat(NWNX_Tileset, sFunc);
-    str.fY = NWNX_GetReturnValueFloat(NWNX_Tileset, sFunc);
-    str.fX = NWNX_GetReturnValueFloat(NWNX_Tileset, sFunc);
-    str.nType = NWNX_GetReturnValueInt(NWNX_Tileset, sFunc);
-
+    str.fOrientation = NWNXPopFloat();
+    str.fZ = NWNXPopFloat();
+    str.fY = NWNXPopFloat();
+    str.fX = NWNXPopFloat();
+    str.nType = NWNXPopInt();
     return str;
 }
 
 void NWNX_Tileset_SetAreaTileOverride(string sAreaResRef, string sOverrideName)
 {
-    string sFunc = "SetAreaTileOverride";
-
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sOverrideName);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sAreaResRef);
-
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
+    NWNXPushString(sOverrideName);
+    NWNXPushString(sAreaResRef);
+    NWNXCall(NWNX_Tileset, "SetAreaTileOverride");
 }
 
 void NWNX_Tileset_CreateTileOverride(string sOverrideName, string sTileSet, int nWidth, int nHeight)
 {
-    string sFunc = "CreateTileOverride";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nHeight);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nWidth);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sTileSet);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sOverrideName);
-
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
+    NWNXPushInt(nHeight);
+    NWNXPushInt(nWidth);
+    NWNXPushString(sTileSet);
+    NWNXPushString(sOverrideName);
+    NWNXCall(NWNX_Tileset, "CreateTileOverride");
 }
 
 void NWNX_Tileset_DeleteTileOverride(string sOverrideName)
 {
-    string sFunc = "DeleteTileOverride";
-
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sOverrideName);
-
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
+    NWNXPushString(sOverrideName);
+    NWNXCall(NWNX_Tileset, "DeleteTileOverride");
 }
 
 void NWNX_Tileset_SetOverrideTileData(string sOverrideName, int nIndex, struct NWNX_Tileset_CustomTileData strCustomTileData)
 {
-    string sFunc = "SetOverrideTileData";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, strCustomTileData.bAnimLoop3);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, strCustomTileData.bAnimLoop2);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, strCustomTileData.bAnimLoop1);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, strCustomTileData.nSourceLightColor2);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, strCustomTileData.nSourceLightColor1);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, strCustomTileData.nMainLightColor2);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, strCustomTileData.nMainLightColor1);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, strCustomTileData.nHeight);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, strCustomTileData.nOrientation);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, strCustomTileData.nTileID);
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nIndex);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sOverrideName);
-
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
+    NWNXPushInt(strCustomTileData.bAnimLoop3);
+    NWNXPushInt(strCustomTileData.bAnimLoop2);
+    NWNXPushInt(strCustomTileData.bAnimLoop1);
+    NWNXPushInt(strCustomTileData.nSourceLightColor2);
+    NWNXPushInt(strCustomTileData.nSourceLightColor1);
+    NWNXPushInt(strCustomTileData.nMainLightColor2);
+    NWNXPushInt(strCustomTileData.nMainLightColor1);
+    NWNXPushInt(strCustomTileData.nHeight);
+    NWNXPushInt(strCustomTileData.nOrientation);
+    NWNXPushInt(strCustomTileData.nTileID);
+    NWNXPushInt(nIndex);
+    NWNXPushString(sOverrideName);
+    NWNXCall(NWNX_Tileset, "SetOverrideTileData");
 }
 
 void NWNX_Tileset_DeleteOverrideTileData(string sOverrideName, int nIndex)
 {
-    string sFunc = "DeleteOverrideTileData";
-
-    NWNX_PushArgumentInt(NWNX_Tileset, sFunc, nIndex);
-    NWNX_PushArgumentString(NWNX_Tileset, sFunc, sOverrideName);
-
-    NWNX_CallFunction(NWNX_Tileset, sFunc);
+    NWNXPushInt(nIndex);
+    NWNXPushString(sOverrideName);
+    NWNXCall(NWNX_Tileset, "DeleteOverrideTileData");
 }

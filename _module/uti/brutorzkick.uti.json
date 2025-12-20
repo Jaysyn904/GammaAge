@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13228,
     "type": "cexolocstring",
     "value": {
-      "0": "Brutorz Kick"
+      "0": "Brutorz Kick",
+      "id": 13228
     }
   },
   "ModelPart1": {

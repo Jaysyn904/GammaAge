@@ -642,10 +642,10 @@
     "value": ""
   },
   "Description": {
-    "id": 40602,
     "type": "cexolocstring",
     "value": {
-      "0": ""
+      "0": "",
+      "id": 40602
     }
   },
   "Dex": {
@@ -727,10 +727,10 @@
     ]
   },
   "FirstName": {
-    "id": 2890,
     "type": "cexolocstring",
     "value": {
-      "0": "Skyzzor'n Queen"
+      "0": "Skyzzor'n Queen",
+      "id": 2890
     }
   },
   "fortbonus": {

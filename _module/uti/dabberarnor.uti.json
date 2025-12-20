@@ -129,10 +129,10 @@
     "value": 12
   },
   "LocalizedName": {
-    "id": 12841,
     "type": "cexolocstring",
     "value": {
-      "0": "Dabber Arnor"
+      "0": "Dabber Arnor",
+      "id": 12841
     }
   },
   "Metal1Color": {

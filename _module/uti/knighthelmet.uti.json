@@ -53,10 +53,10 @@
     "value": 56
   },
   "LocalizedName": {
-    "id": 84262,
     "type": "cexolocstring",
     "value": {
-      "0": "Knight Helmet"
+      "0": "Knight Helmet",
+      "id": 84262
     }
   },
   "Metal1Color": {

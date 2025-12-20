@@ -37,10 +37,10 @@
     "value": 1
   },
   "LocalizedName": {
-    "id": 1551,
     "type": "cexolocstring",
     "value": {
-      "0": "Riot Shield"
+      "0": "Riot Shield",
+      "id": 1551
     }
   },
   "ModelPart1": {

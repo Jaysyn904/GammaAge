@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 90562,
     "type": "cexolocstring",
     "value": {
-      "0": "Indie Touch"
+      "0": "Indie Touch",
+      "id": 90562
     }
   },
   "ModelPart1": {

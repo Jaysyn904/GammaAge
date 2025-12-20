@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 90568,
     "type": "cexolocstring",
     "value": {
-      "0": "Chesex Properties"
+      "0": "Chesex Properties",
+      "id": 90568
     }
   },
   "ModelPart1": {

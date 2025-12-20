@@ -37,10 +37,10 @@
     "value": 1
   },
   "LocalizedName": {
-    "id": 13265,
     "type": "cexolocstring",
     "value": {
-      "0": "Kai Lin Claw"
+      "0": "Kai Lin Claw",
+      "id": 13265
     }
   },
   "ModelPart1": {

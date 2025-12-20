@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13247,
     "type": "cexolocstring",
     "value": {
-      "0": "Tarn Zeb Bite"
+      "0": "Tarn Zeb Bite",
+      "id": 13247
     }
   },
   "ModelPart1": {

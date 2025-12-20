@@ -129,10 +129,10 @@
     "value": 22
   },
   "LocalizedName": {
-    "id": 181,
     "type": "cexolocstring",
     "value": {
-      "0": "Servfice Bot Body"
+      "0": "Servfice Bot Body",
+      "id": 181
     }
   },
   "Metal1Color": {

@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13086,
     "type": "cexolocstring",
     "value": {
-      "0": "Relanops Properties"
+      "0": "Relanops Properties",
+      "id": 13086
     }
   },
   "ModelPart1": {

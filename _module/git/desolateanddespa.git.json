@@ -105,9 +105,10 @@
           "value": ""
         },
         "Description": {
-          "id": 12439,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12439
+          }
         },
         "Dex": {
           "type": "byte",
@@ -155,9 +156,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13230,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13230
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -259,9 +261,10 @@
           ]
         },
         "FirstName": {
-          "id": 12441,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12441
+          }
         },
         "fortbonus": {
           "type": "short",
@@ -906,7 +909,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 20.76999473571777
+          "value": 20.769994735717773
         },
         "YOrientation": {
           "type": "float",
@@ -914,7 +917,7 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 19.48442077636719
+          "value": 19.484420776367188
         },
         "ZPosition": {
           "type": "float",
@@ -980,9 +983,10 @@
           "value": ""
         },
         "Description": {
-          "id": 12439,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12439
+          }
         },
         "Dex": {
           "type": "byte",
@@ -1030,9 +1034,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13230,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13230
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -1134,9 +1139,10 @@
           ]
         },
         "FirstName": {
-          "id": 12441,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12441
+          }
         },
         "fortbonus": {
           "type": "short",
@@ -1781,7 +1787,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 29.05035018920898
+          "value": 29.050350189208984
         },
         "YOrientation": {
           "type": "float",
@@ -1855,9 +1861,10 @@
           "value": ""
         },
         "Description": {
-          "id": 12439,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12439
+          }
         },
         "Dex": {
           "type": "byte",
@@ -1905,9 +1912,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13230,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13230
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -2009,9 +2017,10 @@
           ]
         },
         "FirstName": {
-          "id": 12441,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12441
+          }
         },
         "fortbonus": {
           "type": "short",
@@ -2730,9 +2739,10 @@
           "value": ""
         },
         "Description": {
-          "id": 12439,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12439
+          }
         },
         "Dex": {
           "type": "byte",
@@ -2780,9 +2790,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13230,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13230
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -2884,9 +2895,10 @@
           ]
         },
         "FirstName": {
-          "id": 12441,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12441
+          }
         },
         "fortbonus": {
           "type": "short",
@@ -3531,7 +3543,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 36.24361419677734
+          "value": 36.243614196777344
         },
         "YOrientation": {
           "type": "float",
@@ -3539,7 +3551,7 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 6.99939775466919
+          "value": 6.9993977546691895
         },
         "ZPosition": {
           "type": "float",
@@ -3605,9 +3617,10 @@
           "value": ""
         },
         "Description": {
-          "id": 12429,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12429
+          }
         },
         "Dex": {
           "type": "byte",
@@ -3655,9 +3668,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13265,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13265
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -3775,9 +3789,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13265,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13265
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -3895,9 +3910,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13253,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13253
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -4015,9 +4031,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13101,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13101
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -4126,9 +4143,10 @@
           ]
         },
         "FirstName": {
-          "id": 57919,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 57919
+          }
         },
         "fortbonus": {
           "type": "short",
@@ -4773,7 +4791,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 37.59464263916016
+          "value": 37.594642639160156
         },
         "YOrientation": {
           "type": "float",
@@ -4781,11 +4799,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 47.08803558349609
+          "value": 47.088035583496094
         },
         "ZPosition": {
           "type": "float",
-          "value": 10.02328968048096
+          "value": 10.023289680480957
         }
       },
       {
@@ -4847,9 +4865,10 @@
           "value": ""
         },
         "Description": {
-          "id": 12429,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12429
+          }
         },
         "Dex": {
           "type": "byte",
@@ -4897,9 +4916,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13265,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13265
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -5017,9 +5037,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13265,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13265
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -5137,9 +5158,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13253,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13253
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -5257,9 +5279,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13101,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13101
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -5368,9 +5391,10 @@
           ]
         },
         "FirstName": {
-          "id": 57919,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 57919
+          }
         },
         "fortbonus": {
           "type": "short",
@@ -6023,7 +6047,7 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 70.35720825195313
+          "value": 70.35720825195312
         },
         "ZPosition": {
           "type": "float",
@@ -6089,9 +6113,10 @@
           "value": ""
         },
         "Description": {
-          "id": 12817,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12817
+          }
         },
         "Dex": {
           "type": "byte",
@@ -6139,9 +6164,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13242,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13242
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -6259,9 +6285,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13242,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13242
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -6379,9 +6406,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13242,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13242
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -6499,9 +6527,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13074,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13074
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -6648,10 +6677,10 @@
           ]
         },
         "FirstName": {
-          "id": 12818,
           "type": "cexolocstring",
           "value": {
-            "0": "Winter Wolf"
+            "0": "Winter Wolf",
+            "id": 12818
           }
         },
         "fortbonus": {
@@ -7343,7 +7372,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 75.99844360351563
+          "value": 75.99844360351562
         },
         "YOrientation": {
           "type": "float",
@@ -7351,7 +7380,7 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 50.68719863891602
+          "value": 50.687198638916016
         },
         "ZPosition": {
           "type": "float",
@@ -7417,10 +7446,10 @@
           "value": ""
         },
         "Description": {
-          "id": 12420,
           "type": "cexolocstring",
           "value": {
-            "0": "The inner core of your being, that which gives you your psionic powers."
+            "0": "The inner core of your being, that which gives you your psionic powers.",
+            "id": 12420
           }
         },
         "Dex": {
@@ -7459,10 +7488,10 @@
           ]
         },
         "FirstName": {
-          "id": 12421,
           "type": "cexolocstring",
           "value": {
-            "0": "Inner Core"
+            "0": "Inner Core",
+            "id": 12421
           }
         },
         "fortbonus": {
@@ -8325,7 +8354,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": -1.570794820785523
+          "value": -1.5707948207855225
         },
         "CloseLockDC": {
           "type": "byte",
@@ -8400,9 +8429,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5349,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5349
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -8518,7 +8548,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 12.88000011444092
+          "value": 12.880000114440918
         },
         "Z": {
           "type": "float",
@@ -8573,10 +8603,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14533,
           "type": "cexolocstring",
           "value": {
-            "0": "A portal glows softly before you. You wonder where it leads."
+            "0": "A portal glows softly before you. You wonder where it leads.",
+            "id": 14533
           }
         },
         "DisarmDC": {
@@ -8624,10 +8654,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5670,
           "type": "cexolocstring",
           "value": {
-            "0": "Genesis Exit Portal"
+            "0": "Genesis Exit Portal",
+            "id": 5670
           }
         },
         "OnClick": {
@@ -8756,11 +8786,11 @@
         },
         "X": {
           "type": "float",
-          "value": 39.69971084594727
+          "value": 39.699710845947266
         },
         "Y": {
           "type": "float",
-          "value": 49.18886566162109
+          "value": 49.188865661621094
         },
         "Z": {
           "type": "float",
@@ -8803,9 +8833,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 68030,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68030
+          }
         },
         "Looping": {
           "type": "byte",
@@ -8821,7 +8852,7 @@
         },
         "PitchVariation": {
           "type": "float",
-          "value": 0.2000000029802322
+          "value": 0.20000000298023224
         },
         "Positional": {
           "type": "byte",
@@ -8881,15 +8912,15 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 35.77315521240234
+          "value": 35.773155212402344
         },
         "YPosition": {
           "type": "float",
-          "value": 28.92969131469727
+          "value": 28.929691314697266
         },
         "ZPosition": {
           "type": "float",
-          "value": -1.899999856948853
+          "value": -1.8999998569488525
         }
       },
       {
@@ -8923,9 +8954,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 68030,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68030
+          }
         },
         "Looping": {
           "type": "byte",
@@ -8941,7 +8973,7 @@
         },
         "PitchVariation": {
           "type": "float",
-          "value": 0.2000000029802322
+          "value": 0.20000000298023224
         },
         "Positional": {
           "type": "byte",
@@ -9001,7 +9033,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 2.996747970581055
+          "value": 2.9967479705810547
         },
         "YPosition": {
           "type": "float",
@@ -9009,7 +9041,7 @@
         },
         "ZPosition": {
           "type": "float",
-          "value": 1.588324546813965
+          "value": 1.5883245468139648
         }
       },
       {
@@ -9043,9 +9075,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 68034,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68034
+          }
         },
         "Looping": {
           "type": "byte",
@@ -9061,7 +9094,7 @@
         },
         "PitchVariation": {
           "type": "float",
-          "value": 0.2000000029802322
+          "value": 0.20000000298023224
         },
         "Positional": {
           "type": "byte",
@@ -9163,9 +9196,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 91312,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 91312
+          }
         },
         "Looping": {
           "type": "byte",
@@ -9181,7 +9215,7 @@
         },
         "PitchVariation": {
           "type": "float",
-          "value": 0.300000011920929
+          "value": 0.30000001192092896
         },
         "Positional": {
           "type": "byte",
@@ -9304,7 +9338,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 39.02038192749023
+          "value": 39.020381927490234
         },
         "YPosition": {
           "type": "float",
@@ -9346,9 +9380,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 91312,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 91312
+          }
         },
         "Looping": {
           "type": "byte",
@@ -9364,7 +9399,7 @@
         },
         "PitchVariation": {
           "type": "float",
-          "value": 0.300000011920929
+          "value": 0.30000001192092896
         },
         "Positional": {
           "type": "byte",
@@ -9491,11 +9526,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 55.63458633422852
+          "value": 55.634586334228516
         },
         "ZPosition": {
           "type": "float",
-          "value": 11.29591751098633
+          "value": 11.295917510986328
         }
       },
       {
@@ -9529,9 +9564,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 91311,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 91311
+          }
         },
         "Looping": {
           "type": "byte",
@@ -9547,7 +9583,7 @@
         },
         "PitchVariation": {
           "type": "float",
-          "value": 0.300000011920929
+          "value": 0.30000001192092896
         },
         "Positional": {
           "type": "byte",
@@ -9670,11 +9706,11 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 7.411387443542481
+          "value": 7.4113874435424805
         },
         "YPosition": {
           "type": "float",
-          "value": 46.72670745849609
+          "value": 46.726707458496094
         },
         "ZPosition": {
           "type": "float",
@@ -9712,9 +9748,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 91311,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 91311
+          }
         },
         "Looping": {
           "type": "byte",
@@ -9730,7 +9767,7 @@
         },
         "PitchVariation": {
           "type": "float",
-          "value": 0.300000011920929
+          "value": 0.30000001192092896
         },
         "Positional": {
           "type": "byte",
@@ -9895,9 +9932,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 67845,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 67845
+          }
         },
         "Looping": {
           "type": "byte",
@@ -9977,7 +10015,7 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 13.41970634460449
+          "value": 13.419706344604492
         },
         "ZPosition": {
           "type": "float",
@@ -10015,9 +10053,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 67903,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 67903
+          }
         },
         "Looping": {
           "type": "byte",
@@ -10101,7 +10140,7 @@
         },
         "ZPosition": {
           "type": "float",
-          "value": 2.099999904632568
+          "value": 2.0999999046325684
         }
       }
     ]

@@ -133,10 +133,10 @@
     "value": 11
   },
   "LocalizedName": {
-    "id": 12925,
     "type": "cexolocstring",
     "value": {
-      "0": "Starting Clothes"
+      "0": "Starting Clothes",
+      "id": 12925
     }
   },
   "Metal1Color": {

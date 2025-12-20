@@ -97,10 +97,10 @@
           "value": 10000
         },
         "Description": {
-          "id": 14595,
           "type": "cexolocstring",
           "value": {
-            "0": "Strange runes and pictographs, likely arcane in nature, have been scorched into the sides of this hide-covered strongbox."
+            "0": "Strange runes and pictographs, likely arcane in nature, have been scorched into the sides of this hide-covered strongbox.",
+            "id": 14595
           }
         },
         "DisarmDC": {
@@ -148,10 +148,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5348,
           "type": "cexolocstring",
           "value": {
-            "0": "Heart of Chaos"
+            "0": "Heart of Chaos",
+            "id": 5348
           }
         },
         "OnClick": {
@@ -280,7 +280,7 @@
         },
         "X": {
           "type": "float",
-          "value": 39.99505233764648
+          "value": 39.995052337646484
         },
         "Y": {
           "type": "float",
@@ -288,7 +288,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0000095367431640625
         }
       },
       {
@@ -307,7 +307,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.14158821105957
+          "value": 3.1415882110595703
         },
         "BodyBag": {
           "type": "byte",
@@ -326,9 +326,10 @@
           "value": 10
         },
         "Description": {
-          "id": 75934,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 75934
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -375,9 +376,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 68906,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68906
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -513,7 +515,7 @@
         },
         "Z": {
           "type": "float",
-          "value": -8.381903171539307e-009
+          "value": -8.381903171539307e-9
         }
       },
       {
@@ -551,10 +553,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14594,
           "type": "cexolocstring",
           "value": {
-            "0": ""
+            "0": "",
+            "id": 14594
           }
         },
         "DisarmDC": {
@@ -602,10 +604,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5348,
           "type": "cexolocstring",
           "value": {
-            "0": "PRC Manifestation Token Storage"
+            "0": "PRC Manifestation Token Storage",
+            "id": 5348
           }
         },
         "OnClick": {
@@ -780,9 +782,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14594,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 14594
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -829,10 +832,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5348,
           "type": "cexolocstring",
           "value": {
-            "0": "PRC_CRAFT_STORAGE_CHEST"
+            "0": "PRC_CRAFT_STORAGE_CHEST",
+            "id": 5348
           }
         },
         "OnClick": {
@@ -1007,9 +1010,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14594,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 14594
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -1056,10 +1060,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5348,
           "type": "cexolocstring",
           "value": {
-            "0": "\";\\n"
+            "0": "\";\\n",
+            "id": 5348
           }
         },
         "OnClick": {
@@ -1274,7 +1278,7 @@
         },
         "ZPosition": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -1296,10 +1300,10 @@
           "value": ""
         },
         "LocalizedName": {
-          "id": 14817,
           "type": "cexolocstring",
           "value": {
-            "0": "PRC Shifting Template creature spawn location"
+            "0": "PRC Shifting Template creature spawn location",
+            "id": 14817
           }
         },
         "MapNote": {

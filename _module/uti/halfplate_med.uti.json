@@ -131,10 +131,10 @@
     "value": 22
   },
   "LocalizedName": {
-    "id": 12839,
     "type": "cexolocstring",
     "value": {
-      "0": "Half Plate, Medium"
+      "0": "Half Plate, Medium",
+      "id": 12839
     }
   },
   "Metal1Color": {

@@ -153,10 +153,10 @@
     "value": ""
   },
   "Description": {
-    "id": 12575,
     "type": "cexolocstring",
     "value": {
-      "0": ""
+      "0": "",
+      "id": 12575
     }
   },
   "Dex": {
@@ -231,10 +231,10 @@
     ]
   },
   "FirstName": {
-    "id": 12576,
     "type": "cexolocstring",
     "value": {
-      "0": "Service Robot"
+      "0": "Service Robot",
+      "id": 12576
     }
   },
   "fortbonus": {

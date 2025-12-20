@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13156,
     "type": "cexolocstring",
     "value": {
-      "0": "Marlock Properties"
+      "0": "Marlock Properties",
+      "id": 13156
     }
   },
   "ModelPart1": {

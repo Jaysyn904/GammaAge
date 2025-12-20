@@ -129,10 +129,10 @@
     "value": 7
   },
   "LocalizedName": {
-    "id": 12842,
     "type": "cexolocstring",
     "value": {
-      "0": "Breastplate, Medium"
+      "0": "Breastplate, Medium",
+      "id": 12842
     }
   },
   "Metal1Color": {

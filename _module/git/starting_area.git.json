@@ -246,9 +246,10 @@
                 "value": 7
               },
               "LocalizedName": {
-                "id": 12839,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 12839
+                }
               },
               "Metal1Color": {
                 "type": "byte",
@@ -1042,7 +1043,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 15.26881313323975
+          "value": 15.268813133239746
         },
         "YOrientation": {
           "type": "float",
@@ -1054,7 +1055,7 @@
         },
         "ZPosition": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       }
     ]
@@ -1090,7 +1091,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 1.570794224739075
+          "value": 1.5707942247390747
         },
         "BodyBag": {
           "type": "byte",
@@ -1109,10 +1110,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14687,
           "type": "cexolocstring",
           "value": {
-            "0": "Edit this description to provide instructions for players entering the module.\n\nThis can include things like:\n\n-- Using the Starting Merchant to equip themselves\n\n-- Background information on the module setting \n\n-- Where the players will find themselves once they enter it\n\n-- How to get in the adventure (by talking to an NPC, using a starting portal, going to an area transition, etc.)"
+            "0": "Edit this description to provide instructions for players entering the module.\n\nThis can include things like:\n\n-- Using the Starting Merchant to equip themselves\n\n-- Background information on the module setting \n\n-- Where the players will find themselves once they enter it\n\n-- How to get in the adventure (by talking to an NPC, using a starting portal, going to an area transition, etc.)",
+            "id": 14687
           }
         },
         "DisarmDC": {
@@ -1160,10 +1161,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 14688,
           "type": "cexolocstring",
           "value": {
-            "0": "Examine me - Intro"
+            "0": "Examine me - Intro",
+            "id": 14688
           }
         },
         "OnClick": {
@@ -1292,15 +1293,15 @@
         },
         "X": {
           "type": "float",
-          "value": 23.10303688049316
+          "value": 23.103036880493164
         },
         "Y": {
           "type": "float",
-          "value": 15.01717376708984
+          "value": 15.017173767089844
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -1319,7 +1320,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 1.570794224739075
+          "value": 1.5707942247390747
         },
         "BodyBag": {
           "type": "byte",
@@ -1338,10 +1339,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14562,
           "type": "cexolocstring",
           "value": {
-            "0": "Edit this description to describe your module's ruleset to players. This can include things like:\n\nResting rules\n\nBleeding/Death/Respawn rules\n\nAdditional major systems added\n\nSpecial items and their functions"
+            "0": "Edit this description to describe your module's ruleset to players. This can include things like:\n\nResting rules\n\nBleeding/Death/Respawn rules\n\nAdditional major systems added\n\nSpecial items and their functions",
+            "id": 14562
           }
         },
         "DisarmDC": {
@@ -1389,10 +1390,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 14561,
           "type": "cexolocstring",
           "value": {
-            "0": "Examine me to see the Ruleset"
+            "0": "Examine me to see the Ruleset",
+            "id": 14561
           }
         },
         "OnClick": {
@@ -1521,15 +1522,15 @@
         },
         "X": {
           "type": "float",
-          "value": 14.46738719940186
+          "value": 14.467387199401855
         },
         "Y": {
           "type": "float",
-          "value": 14.96477794647217
+          "value": 14.964777946472168
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -1548,7 +1549,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": -1.055378556251526
+          "value": -1.0553785562515259
         },
         "BodyBag": {
           "type": "byte",
@@ -1567,10 +1568,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14662,
           "type": "cexolocstring",
           "value": {
-            "0": "As you look carefully you can see a place where you can sit down."
+            "0": "As you look carefully you can see a place where you can sit down.",
+            "id": 14662
           }
         },
         "DisarmDC": {
@@ -1618,10 +1619,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5800,
           "type": "cexolocstring",
           "value": {
-            "0": "Sit"
+            "0": "Sit",
+            "id": 5800
           }
         },
         "OnClick": {
@@ -1750,11 +1751,11 @@
         },
         "X": {
           "type": "float",
-          "value": 23.35244941711426
+          "value": 23.352449417114258
         },
         "Y": {
           "type": "float",
-          "value": 24.66805458068848
+          "value": 24.668054580688477
         },
         "Z": {
           "type": "float",
@@ -1777,7 +1778,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": -1.055378556251526
+          "value": -1.0553785562515259
         },
         "BodyBag": {
           "type": "byte",
@@ -1796,10 +1797,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14662,
           "type": "cexolocstring",
           "value": {
-            "0": "As you look carefully you can see a place where you can sit down."
+            "0": "As you look carefully you can see a place where you can sit down.",
+            "id": 14662
           }
         },
         "DisarmDC": {
@@ -1847,10 +1848,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5800,
           "type": "cexolocstring",
           "value": {
-            "0": "Sit"
+            "0": "Sit",
+            "id": 5800
           }
         },
         "OnClick": {
@@ -1979,7 +1980,7 @@
         },
         "X": {
           "type": "float",
-          "value": 24.34877395629883
+          "value": 24.348773956298828
         },
         "Y": {
           "type": "float",
@@ -2006,7 +2007,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 0.417241781949997
+          "value": 0.41724178194999695
         },
         "BodyBag": {
           "type": "byte",
@@ -2025,10 +2026,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14662,
           "type": "cexolocstring",
           "value": {
-            "0": "As you look carefully you can see a place where you can sit down."
+            "0": "As you look carefully you can see a place where you can sit down.",
+            "id": 14662
           }
         },
         "DisarmDC": {
@@ -2076,10 +2077,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5800,
           "type": "cexolocstring",
           "value": {
-            "0": "Sit"
+            "0": "Sit",
+            "id": 5800
           }
         },
         "OnClick": {
@@ -2212,11 +2213,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 23.24041557312012
+          "value": 23.240415573120117
         },
         "Z": {
           "type": "float",
-          "value": 0.6441644430160523
+          "value": 0.6441644430160522
         }
       },
       {
@@ -2254,10 +2255,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14662,
           "type": "cexolocstring",
           "value": {
-            "0": "As you look carefully you can see a place where you can sit down."
+            "0": "As you look carefully you can see a place where you can sit down.",
+            "id": 14662
           }
         },
         "DisarmDC": {
@@ -2305,10 +2306,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5800,
           "type": "cexolocstring",
           "value": {
-            "0": "Sit"
+            "0": "Sit",
+            "id": 5800
           }
         },
         "OnClick": {
@@ -2464,7 +2465,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 2.037125110626221
+          "value": 2.0371251106262207
         },
         "BodyBag": {
           "type": "byte",
@@ -2483,10 +2484,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14662,
           "type": "cexolocstring",
           "value": {
-            "0": "As you look carefully you can see a place where you can sit down."
+            "0": "As you look carefully you can see a place where you can sit down.",
+            "id": 14662
           }
         },
         "DisarmDC": {
@@ -2534,10 +2535,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5800,
           "type": "cexolocstring",
           "value": {
-            "0": "Sit"
+            "0": "Sit",
+            "id": 5800
           }
         },
         "OnClick": {
@@ -2670,7 +2671,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 5.303233146667481
+          "value": 5.3032331466674805
         },
         "Z": {
           "type": "float",
@@ -2693,7 +2694,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 2.061669826507568
+          "value": 2.0616698265075684
         },
         "BodyBag": {
           "type": "byte",
@@ -2712,10 +2713,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14662,
           "type": "cexolocstring",
           "value": {
-            "0": "As you look carefully you can see a place where you can sit down."
+            "0": "As you look carefully you can see a place where you can sit down.",
+            "id": 14662
           }
         },
         "DisarmDC": {
@@ -2763,10 +2764,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5800,
           "type": "cexolocstring",
           "value": {
-            "0": "Sit"
+            "0": "Sit",
+            "id": 5800
           }
         },
         "OnClick": {
@@ -2922,7 +2923,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": -2.675251483917236
+          "value": -2.6752514839172363
         },
         "BodyBag": {
           "type": "byte",
@@ -2941,10 +2942,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14662,
           "type": "cexolocstring",
           "value": {
-            "0": "As you look carefully you can see a place where you can sit down."
+            "0": "As you look carefully you can see a place where you can sit down.",
+            "id": 14662
           }
         },
         "DisarmDC": {
@@ -2992,10 +2993,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5800,
           "type": "cexolocstring",
           "value": {
-            "0": "Sit"
+            "0": "Sit",
+            "id": 5800
           }
         },
         "OnClick": {
@@ -3124,7 +3125,7 @@
         },
         "X": {
           "type": "float",
-          "value": 24.75380325317383
+          "value": 24.753803253173828
         },
         "Y": {
           "type": "float",
@@ -3170,10 +3171,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14662,
           "type": "cexolocstring",
           "value": {
-            "0": "As you look carefully you can see a place where you can sit down."
+            "0": "As you look carefully you can see a place where you can sit down.",
+            "id": 14662
           }
         },
         "DisarmDC": {
@@ -3221,10 +3222,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5800,
           "type": "cexolocstring",
           "value": {
-            "0": "Sit"
+            "0": "Sit",
+            "id": 5800
           }
         },
         "OnClick": {
@@ -3353,7 +3354,7 @@
         },
         "X": {
           "type": "float",
-          "value": 22.80753707885742
+          "value": 22.807537078857422
         },
         "Y": {
           "type": "float",
@@ -3399,9 +3400,10 @@
           "value": 10
         },
         "Description": {
-          "id": 110890,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 110890
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -3448,9 +3450,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5822
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -3582,11 +3585,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 18.72430610656738
+          "value": 18.724306106567383
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -3624,9 +3627,10 @@
           "value": 10
         },
         "Description": {
-          "id": 110890,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 110890
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -3673,9 +3677,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5822
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -3811,7 +3816,7 @@
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -3830,7 +3835,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": -1.42353367805481
+          "value": -1.4235336780548096
         },
         "BodyBag": {
           "type": "byte",
@@ -3849,9 +3854,10 @@
           "value": 10
         },
         "Description": {
-          "id": 110890,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 110890
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -3898,9 +3904,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5822
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -4032,11 +4039,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 16.87439155578613
+          "value": 16.874391555786133
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -4074,9 +4081,10 @@
           "value": 10
         },
         "Description": {
-          "id": 110890,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 110890
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -4123,9 +4131,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5822
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -4253,15 +4262,15 @@
         },
         "X": {
           "type": "float",
-          "value": 10.68344688415527
+          "value": 10.683446884155273
         },
         "Y": {
           "type": "float",
-          "value": 13.47805309295654
+          "value": 13.478053092956543
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -4280,7 +4289,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": -2.601631164550781
+          "value": -2.6016311645507812
         },
         "BodyBag": {
           "type": "byte",
@@ -4299,9 +4308,10 @@
           "value": 10
         },
         "Description": {
-          "id": 110890,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 110890
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -4348,9 +4358,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5822
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -4482,11 +4493,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 11.57683658599854
+          "value": 11.576836585998535
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -4505,7 +4516,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 2.503453731536865
+          "value": 2.5034537315368652
         },
         "BodyBag": {
           "type": "byte",
@@ -4524,9 +4535,10 @@
           "value": 10
         },
         "Description": {
-          "id": 110890,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 110890
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -4573,9 +4585,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5822
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -4707,11 +4720,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 11.12642002105713
+          "value": 11.126420021057129
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -4730,7 +4743,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 1.619882822036743
+          "value": 1.6198828220367432
         },
         "BodyBag": {
           "type": "byte",
@@ -4749,10 +4762,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14689,
           "type": "cexolocstring",
           "value": {
-            "0": "A place for PCs to sit and talk about their characters' backgrounds and skills, before entering the adventure"
+            "0": "A place for PCs to sit and talk about their characters' backgrounds and skills, before entering the adventure",
+            "id": 14689
           }
         },
         "DisarmDC": {
@@ -4800,10 +4813,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 14688,
           "type": "cexolocstring",
           "value": {
-            "0": "PC gathering area"
+            "0": "PC gathering area",
+            "id": 14688
           }
         },
         "OnClick": {
@@ -4932,15 +4945,15 @@
         },
         "X": {
           "type": "float",
-          "value": 10.91083335876465
+          "value": 10.910833358764648
         },
         "Y": {
           "type": "float",
-          "value": 10.68643474578857
+          "value": 10.686434745788574
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -4959,7 +4972,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 1.865317225456238
+          "value": 1.8653172254562378
         },
         "BodyBag": {
           "type": "byte",
@@ -4978,9 +4991,10 @@
           "value": 10
         },
         "Description": {
-          "id": 110890,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 110890
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -5027,9 +5041,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5822
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -5161,11 +5176,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 13.27003192901611
+          "value": 13.270031929016113
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -5184,7 +5199,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 1.030834794044495
+          "value": 1.0308347940444946
         },
         "BodyBag": {
           "type": "byte",
@@ -5203,9 +5218,10 @@
           "value": 10
         },
         "Description": {
-          "id": 110890,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 110890
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -5252,9 +5268,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5822
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -5386,11 +5403,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 16.43094062805176
+          "value": 16.430940628051758
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -5409,7 +5426,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 3.141586065292358
+          "value": 3.1415860652923584
         },
         "BodyBag": {
           "type": "byte",
@@ -5428,10 +5445,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14689,
           "type": "cexolocstring",
           "value": {
-            "0": "Use this starting merchant to equip your character.\n\nThe merchant buys back items at their sale price, so you can freely exchange them."
+            "0": "Use this starting merchant to equip your character.\n\nThe merchant buys back items at their sale price, so you can freely exchange them.",
+            "id": 14689
           }
         },
         "DisarmDC": {
@@ -5479,10 +5496,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 14688,
           "type": "cexolocstring",
           "value": {
-            "0": "Starting Merchant instructions"
+            "0": "Starting Merchant instructions",
+            "id": 14688
           }
         },
         "OnClick": {
@@ -5611,7 +5628,7 @@
         },
         "X": {
           "type": "float",
-          "value": 17.38543319702148
+          "value": 17.385433197021484
         },
         "Y": {
           "type": "float",
@@ -5657,10 +5674,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14718,
           "type": "cexolocstring",
           "value": {
-            "0": "A searing shaft of blue light descends from some unseen place above."
+            "0": "A searing shaft of blue light descends from some unseen place above.",
+            "id": 14718
           }
         },
         "DisarmDC": {
@@ -5708,10 +5725,10 @@
           "value": 1
         },
         "LocName": {
-          "id": 14719,
           "type": "cexolocstring",
           "value": {
-            "0": "Starting Portal"
+            "0": "Starting Portal",
+            "id": 14719
           }
         },
         "OnClick": {
@@ -5844,11 +5861,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 26.60710525512695
+          "value": 26.607105255126953
         },
         "Z": {
           "type": "float",
-          "value": -2.384185791015625e-007
+          "value": -0.0000002384185791015625
         }
       },
       {
@@ -5867,7 +5884,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": -2.208930969238281
+          "value": -2.2089309692382812
         },
         "BodyBag": {
           "type": "byte",
@@ -5886,10 +5903,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14662,
           "type": "cexolocstring",
           "value": {
-            "0": "As you look carefully you can see a place where you can sit down."
+            "0": "As you look carefully you can see a place where you can sit down.",
+            "id": 14662
           }
         },
         "DisarmDC": {
@@ -5937,10 +5954,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5800,
           "type": "cexolocstring",
           "value": {
-            "0": "Sit"
+            "0": "Sit",
+            "id": 5800
           }
         },
         "OnClick": {
@@ -6073,7 +6090,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 43.96252059936523
+          "value": 43.962520599365234
         },
         "Z": {
           "type": "float",
@@ -6115,9 +6132,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14623,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 14623
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -6164,10 +6182,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 14616,
           "type": "cexolocstring",
           "value": {
-            "0": "DM Lounge"
+            "0": "DM Lounge",
+            "id": 14616
           }
         },
         "OnClick": {
@@ -6296,7 +6314,7 @@
         },
         "X": {
           "type": "float",
-          "value": 22.17000770568848
+          "value": 22.170007705688477
         },
         "Y": {
           "type": "float",
@@ -6304,7 +6322,7 @@
         },
         "Z": {
           "type": "float",
-          "value": -4.76837158203125e-007
+          "value": -0.000000476837158203125
         }
       },
       {
@@ -6342,10 +6360,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14665,
           "type": "cexolocstring",
           "value": {
-            "0": "This will allow you to set the different module rulesets. It will also send a message to all DMs with the new ruleset information."
+            "0": "This will allow you to set the different module rulesets. It will also send a message to all DMs with the new ruleset information.",
+            "id": 14665
           }
         },
         "DisarmDC": {
@@ -6393,10 +6411,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5716,
           "type": "cexolocstring",
           "value": {
-            "0": "Module Ruleset Controls"
+            "0": "Module Ruleset Controls",
+            "id": 5716
           }
         },
         "OnClick": {
@@ -6533,7 +6551,7 @@
         },
         "Z": {
           "type": "float",
-          "value": -5.222045729169622e-006
+          "value": -0.000005222045729169622
         }
       },
       {
@@ -6571,9 +6589,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14727,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 14727
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -6620,9 +6639,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 111286,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 111286
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -6754,11 +6774,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 54.78756713867188
+          "value": 54.787567138671875
         },
         "Z": {
           "type": "float",
-          "value": -5.222045729169622e-006
+          "value": -0.000005222045729169622
         }
       }
     ]
@@ -6865,9 +6885,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1550,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1550
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -6965,9 +6986,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 179,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 179
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -7065,9 +7087,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1551,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1551
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -7257,9 +7280,10 @@
                       "value": 43
                     },
                     "LocalizedName": {
-                      "id": 12913,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 12913
+                      }
                     },
                     "Metal1Color": {
                       "type": "byte",
@@ -7453,9 +7477,10 @@
                       "value": 25
                     },
                     "LocalizedName": {
-                      "id": 12921,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 12921
+                      }
                     },
                     "Metal1Color": {
                       "type": "byte",
@@ -7649,9 +7674,10 @@
                       "value": 14
                     },
                     "LocalizedName": {
-                      "id": 12917,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 12917
+                      }
                     },
                     "Metal1Color": {
                       "type": "byte",
@@ -7845,9 +7871,10 @@
                       "value": 22
                     },
                     "LocalizedName": {
-                      "id": 12905,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 12905
+                      }
                     },
                     "Metal1Color": {
                       "type": "byte",
@@ -8041,9 +8068,10 @@
                       "value": 46
                     },
                     "LocalizedName": {
-                      "id": 12909,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 12909
+                      }
                     },
                     "Metal1Color": {
                       "type": "byte",
@@ -8237,9 +8265,10 @@
                       "value": 7
                     },
                     "LocalizedName": {
-                      "id": 12906,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 12906
+                      }
                     },
                     "Metal1Color": {
                       "type": "byte",
@@ -8357,9 +8386,10 @@
                       "value": 7
                     },
                     "LocalizedName": {
-                      "id": 12847,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 12847
+                      }
                     },
                     "Metal1Color": {
                       "type": "byte",
@@ -8589,10 +8619,10 @@
                       "value": 7
                     },
                     "LocalizedName": {
-                      "id": 12844,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Chain Shirt, Large"
+                        "0": "Chain Shirt, Large",
+                        "id": 12844
                       }
                     },
                     "Metal1Color": {
@@ -8819,10 +8849,10 @@
                       "value": 7
                     },
                     "LocalizedName": {
-                      "id": 12844,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Chain Shirt, Medium"
+                        "0": "Chain Shirt, Medium",
+                        "id": 12844
                       }
                     },
                     "Metal1Color": {
@@ -9111,10 +9141,10 @@
                       "value": 7
                     },
                     "LocalizedName": {
-                      "id": 12844,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Chain Shirt, Small"
+                        "0": "Chain Shirt, Small",
+                        "id": 12844
                       }
                     },
                     "Metal1Color": {
@@ -9341,10 +9371,10 @@
                       "value": 7
                     },
                     "LocalizedName": {
-                      "id": 12844,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Chain Shirt, Stout"
+                        "0": "Chain Shirt, Stout",
+                        "id": 12844
                       }
                     },
                     "Metal1Color": {
@@ -9602,10 +9632,10 @@
                       "value": 3
                     },
                     "LocalizedName": {
-                      "id": 12835,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Leather Armor, Large"
+                        "0": "Leather Armor, Large",
+                        "id": 12835
                       }
                     },
                     "Metal1Color": {
@@ -9832,10 +9862,10 @@
                       "value": 3
                     },
                     "LocalizedName": {
-                      "id": 12835,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Leather Armor, Medium"
+                        "0": "Leather Armor, Medium",
+                        "id": 12835
                       }
                     },
                     "Metal1Color": {
@@ -10124,10 +10154,10 @@
                       "value": 3
                     },
                     "LocalizedName": {
-                      "id": 12835,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Leather Armor, Small"
+                        "0": "Leather Armor, Small",
+                        "id": 12835
                       }
                     },
                     "Metal1Color": {
@@ -10354,10 +10384,10 @@
                       "value": 3
                     },
                     "LocalizedName": {
-                      "id": 12835,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Leather Armor, Stout"
+                        "0": "Leather Armor, Stout",
+                        "id": 12835
                       }
                     },
                     "Metal1Color": {
@@ -10615,10 +10645,10 @@
                       "value": 10
                     },
                     "LocalizedName": {
-                      "id": 12836,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Studded Leather Armor, Large"
+                        "0": "Studded Leather Armor, Large",
+                        "id": 12836
                       }
                     },
                     "Metal1Color": {
@@ -10845,10 +10875,10 @@
                       "value": 10
                     },
                     "LocalizedName": {
-                      "id": 12836,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Studded Leather Armor, Medium"
+                        "0": "Studded Leather Armor, Medium",
+                        "id": 12836
                       }
                     },
                     "Metal1Color": {
@@ -11137,10 +11167,10 @@
                       "value": 10
                     },
                     "LocalizedName": {
-                      "id": 12836,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Studded Leather Armor, Small"
+                        "0": "Studded Leather Armor, Small",
+                        "id": 12836
                       }
                     },
                     "Metal1Color": {
@@ -11367,10 +11397,10 @@
                       "value": 10
                     },
                     "LocalizedName": {
-                      "id": 12836,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Studded Leather Armor, Stout"
+                        "0": "Studded Leather Armor, Stout",
+                        "id": 12836
                       }
                     },
                     "Metal1Color": {
@@ -11628,10 +11658,10 @@
                       "value": 21
                     },
                     "LocalizedName": {
-                      "id": 184,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Chainmail, Large"
+                        "0": "Chainmail, Large",
+                        "id": 184
                       }
                     },
                     "Metal1Color": {
@@ -11858,10 +11888,10 @@
                       "value": 21
                     },
                     "LocalizedName": {
-                      "id": 184,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Chainmail, Medium"
+                        "0": "Chainmail, Medium",
+                        "id": 184
                       }
                     },
                     "Metal1Color": {
@@ -12150,10 +12180,10 @@
                       "value": 21
                     },
                     "LocalizedName": {
-                      "id": 184,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Chainmail, Small"
+                        "0": "Chainmail, Small",
+                        "id": 184
                       }
                     },
                     "Metal1Color": {
@@ -12380,10 +12410,10 @@
                       "value": 21
                     },
                     "LocalizedName": {
-                      "id": 184,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Chainmail, Stout"
+                        "0": "Chainmail, Stout",
+                        "id": 184
                       }
                     },
                     "Metal1Color": {
@@ -12641,10 +12671,10 @@
                       "value": 11
                     },
                     "LocalizedName": {
-                      "id": 12840,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Hide Armor, Large"
+                        "0": "Hide Armor, Large",
+                        "id": 12840
                       }
                     },
                     "Metal1Color": {
@@ -12871,10 +12901,10 @@
                       "value": 11
                     },
                     "LocalizedName": {
-                      "id": 12840,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Hide Armor, Medium"
+                        "0": "Hide Armor, Medium",
+                        "id": 12840
                       }
                     },
                     "Metal1Color": {
@@ -13163,10 +13193,10 @@
                       "value": 11
                     },
                     "LocalizedName": {
-                      "id": 12840,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Hide Armor, Small"
+                        "0": "Hide Armor, Small",
+                        "id": 12840
                       }
                     },
                     "Metal1Color": {
@@ -13393,10 +13423,10 @@
                       "value": 11
                     },
                     "LocalizedName": {
-                      "id": 12840,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Hide Armor, Stout"
+                        "0": "Hide Armor, Stout",
+                        "id": 12840
                       }
                     },
                     "Metal1Color": {
@@ -13654,10 +13684,10 @@
                       "value": 11
                     },
                     "LocalizedName": {
-                      "id": 12837,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Scale Mail, Large"
+                        "0": "Scale Mail, Large",
+                        "id": 12837
                       }
                     },
                     "Metal1Color": {
@@ -13884,10 +13914,10 @@
                       "value": 11
                     },
                     "LocalizedName": {
-                      "id": 12837,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Scale Mail, Medium"
+                        "0": "Scale Mail, Medium",
+                        "id": 12837
                       }
                     },
                     "Metal1Color": {
@@ -14176,10 +14206,10 @@
                       "value": 11
                     },
                     "LocalizedName": {
-                      "id": 12837,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Scale Mail, Small"
+                        "0": "Scale Mail, Small",
+                        "id": 12837
                       }
                     },
                     "Metal1Color": {
@@ -14406,10 +14436,10 @@
                       "value": 11
                     },
                     "LocalizedName": {
-                      "id": 12837,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Scale Mail, Stout"
+                        "0": "Scale Mail, Stout",
+                        "id": 12837
                       }
                     },
                     "Metal1Color": {
@@ -14665,10 +14695,10 @@
                       "value": 14
                     },
                     "LocalizedName": {
-                      "id": 12843,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Banded Mail, Large"
+                        "0": "Banded Mail, Large",
+                        "id": 12843
                       }
                     },
                     "Metal1Color": {
@@ -14893,10 +14923,10 @@
                       "value": 14
                     },
                     "LocalizedName": {
-                      "id": 12843,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Banded Mail, Medium"
+                        "0": "Banded Mail, Medium",
+                        "id": 12843
                       }
                     },
                     "Metal1Color": {
@@ -15183,10 +15213,10 @@
                       "value": 14
                     },
                     "LocalizedName": {
-                      "id": 12843,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Banded Mail, Small"
+                        "0": "Banded Mail, Small",
+                        "id": 12843
                       }
                     },
                     "Metal1Color": {
@@ -15415,10 +15445,10 @@
                       "value": 14
                     },
                     "LocalizedName": {
-                      "id": 12843,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Banded Mail, Stout"
+                        "0": "Banded Mail, Stout",
+                        "id": 12843
                       }
                     },
                     "Metal1Color": {
@@ -15676,10 +15706,10 @@
                       "value": 15
                     },
                     "LocalizedName": {
-                      "id": 12838,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Splint Mail, Large"
+                        "0": "Splint Mail, Large",
+                        "id": 12838
                       }
                     },
                     "Metal1Color": {
@@ -15906,10 +15936,10 @@
                       "value": 15
                     },
                     "LocalizedName": {
-                      "id": 12838,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Splint Mail, Medium"
+                        "0": "Splint Mail, Medium",
+                        "id": 12838
                       }
                     },
                     "Metal1Color": {
@@ -16198,10 +16228,10 @@
                       "value": 15
                     },
                     "LocalizedName": {
-                      "id": 12838,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Splint Mail, Small"
+                        "0": "Splint Mail, Small",
+                        "id": 12838
                       }
                     },
                     "Metal1Color": {
@@ -16428,10 +16458,10 @@
                       "value": 15
                     },
                     "LocalizedName": {
-                      "id": 12838,
                       "type": "cexolocstring",
                       "value": {
-                        "0": "Splint Mail, Stout"
+                        "0": "Splint Mail, Stout",
+                        "id": 12838
                       }
                     },
                     "Metal1Color": {
@@ -16689,9 +16719,10 @@
                       "value": 45
                     },
                     "LocalizedName": {
-                      "id": 12927,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 12927
+                      }
                     },
                     "Metal1Color": {
                       "type": "byte",
@@ -16801,9 +16832,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1517,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1517
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -16909,9 +16941,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1519,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1519
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -17017,9 +17050,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1521,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1521
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -17117,9 +17151,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1532,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1532
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -17225,9 +17260,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 169,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 169
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -17333,9 +17369,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 515,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 515
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -17441,9 +17478,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 168,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 168
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -17549,9 +17587,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 191,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 191
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -17657,9 +17696,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 167,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 167
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -17765,9 +17805,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 166,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 166
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -17873,9 +17914,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1535,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1535
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -17981,9 +18023,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1545,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1545
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -18089,9 +18132,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1547,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1547
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -18197,9 +18241,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 106,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 106
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -18305,9 +18350,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1522,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1522
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -18413,9 +18459,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1529,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1529
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -18521,9 +18568,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 176,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 176
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -18629,9 +18677,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1531,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1531
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -18737,9 +18786,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 178,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 178
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -18845,9 +18895,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 177,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 177
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -18953,9 +19004,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1541,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1541
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -19061,9 +19113,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1544,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1544
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -19169,9 +19222,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1534,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1534
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -19277,9 +19331,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1536,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1536
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -19385,9 +19440,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 175,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 175
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -19493,9 +19549,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1552,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1552
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -19601,9 +19658,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 174,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 174
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -19709,9 +19767,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 173,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 173
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -19817,9 +19876,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 170,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 170
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -19925,9 +19985,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 171,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 171
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -20033,9 +20094,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1555,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1555
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -20133,9 +20195,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1525,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1525
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -20233,9 +20296,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1553,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1553
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -20333,9 +20397,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 1557,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 1557
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -20433,9 +20498,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 13410,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13410
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -20450,9 +20516,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13411,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13411
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -20574,9 +20641,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 13448,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13448
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -20591,9 +20659,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13449,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13449
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -20715,9 +20784,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 13412,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13412
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -20732,9 +20802,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13413,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13413
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -20856,9 +20927,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 13424,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13424
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -20873,9 +20945,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13425,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13425
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -20997,9 +21070,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 13440,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13440
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -21014,9 +21088,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13441,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13441
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -21138,9 +21213,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 13420,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13420
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -21155,9 +21231,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13421,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13421
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -21279,9 +21356,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 13418,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13418
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -21296,9 +21374,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13419,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13419
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -21420,9 +21499,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 13426,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13426
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -21437,9 +21517,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13427,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13427
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -21561,9 +21642,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 13438,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13438
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -21578,9 +21660,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13439,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13439
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -21702,9 +21785,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 13436,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13436
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -21719,9 +21803,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13437,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13437
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -21870,9 +21955,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13675,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13675
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -22002,9 +22088,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13668,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13668
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -22134,9 +22221,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 180,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 180
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -22250,9 +22338,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 2990,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 2990
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -22267,9 +22356,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 2982,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 2982
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -22383,9 +22473,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 2989,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 2989
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -22400,9 +22491,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 2981,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 2981
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -22516,9 +22608,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 2992,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 2992
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -22533,9 +22626,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 2984,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 2984
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -22649,9 +22743,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 2995,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 2995
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -22666,9 +22761,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 2987,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 2987
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -22782,9 +22878,10 @@
                       "value": 0
                     },
                     "DescIdentified": {
-                      "id": 2997,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 2997
+                      }
                     },
                     "Description": {
                       "type": "cexolocstring",
@@ -22799,9 +22896,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 2988,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 2988
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -22931,9 +23029,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 13362,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 13362
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -23059,7 +23158,7 @@
         },
         "ZPosition": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0000095367431640625
         }
       }
     ]

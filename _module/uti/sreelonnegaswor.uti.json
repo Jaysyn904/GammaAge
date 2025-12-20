@@ -37,10 +37,10 @@
     "value": 1
   },
   "LocalizedName": {
-    "id": 167,
     "type": "cexolocstring",
     "value": {
-      "0": "Sreelon Negasword"
+      "0": "Sreelon Negasword",
+      "id": 167
     }
   },
   "ModelPart1": {

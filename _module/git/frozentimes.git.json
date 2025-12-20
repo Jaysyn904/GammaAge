@@ -105,9 +105,10 @@
           "value": ""
         },
         "Description": {
-          "id": 12496,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12496
+          }
         },
         "Dex": {
           "type": "byte",
@@ -155,9 +156,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13274,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13274
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -275,9 +277,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13274,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13274
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -395,9 +398,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13249,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13249
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -515,9 +519,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13185,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13185
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -871,9 +876,10 @@
           ]
         },
         "FirstName": {
-          "id": 12499,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12499
+          }
         },
         "fortbonus": {
           "type": "short",
@@ -933,9 +939,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58571,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58571
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -950,9 +957,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13499,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13499
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -1759,9 +1767,10 @@
           "value": ""
         },
         "Description": {
-          "id": 40608,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 40608
+          }
         },
         "Dex": {
           "type": "byte",
@@ -1901,9 +1910,10 @@
                 "value": 7
               },
               "LocalizedName": {
-                "id": 12844,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 12844
+                }
               },
               "Metal1Color": {
                 "type": "byte",
@@ -1993,9 +2003,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 178,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 178
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -2089,9 +2100,10 @@
                 "value": 0
               },
               "LocalizedName": {
-                "id": 13074,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13074
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -2266,9 +2278,10 @@
           ]
         },
         "FirstName": {
-          "id": 12560,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 12560
+          }
         },
         "fortbonus": {
           "type": "short",
@@ -2913,7 +2926,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 32.63839721679688
+          "value": 32.638397216796875
         },
         "YOrientation": {
           "type": "float",
@@ -2925,7 +2938,7 @@
         },
         "ZPosition": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0000095367431640625
         }
       }
     ]
@@ -3024,9 +3037,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5349,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5349
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -3197,9 +3211,10 @@
           "value": 15
         },
         "Description": {
-          "id": 84192,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 84192
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -3246,9 +3261,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 83445,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 83445
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -3384,7 +3400,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0000095367431640625
         }
       },
       {
@@ -3422,9 +3438,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68828,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68828
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -3471,9 +3488,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 68827,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68827
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -3609,7 +3627,7 @@
         },
         "Z": {
           "type": "float",
-          "value": -7.450580596923828e-008
+          "value": -7.450580596923828e-8
         }
       },
       {
@@ -3647,9 +3665,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -3705,9 +3724,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -3718,9 +3738,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -3802,9 +3823,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -3815,9 +3837,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -3895,9 +3918,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -4071,9 +4095,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -4129,9 +4154,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -4142,9 +4168,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -4226,9 +4253,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -4239,9 +4267,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -4319,9 +4348,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -4495,9 +4525,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -4553,9 +4584,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -4566,9 +4598,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -4650,9 +4683,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -4663,9 +4697,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -4743,9 +4778,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -4919,9 +4955,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -4977,9 +5014,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -4990,9 +5028,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -5074,9 +5113,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -5087,9 +5127,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -5167,9 +5208,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -5297,11 +5339,11 @@
         },
         "X": {
           "type": "float",
-          "value": 50.71347808837891
+          "value": 50.713478088378906
         },
         "Y": {
           "type": "float",
-          "value": 63.52807998657227
+          "value": 63.528079986572266
         },
         "Z": {
           "type": "float",
@@ -5343,9 +5385,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -5401,9 +5444,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -5414,9 +5458,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -5498,9 +5543,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -5511,9 +5557,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -5591,9 +5638,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -5721,11 +5769,11 @@
         },
         "X": {
           "type": "float",
-          "value": 49.41516494750977
+          "value": 49.415164947509766
         },
         "Y": {
           "type": "float",
-          "value": 61.46741104125977
+          "value": 61.467411041259766
         },
         "Z": {
           "type": "float",
@@ -5767,9 +5815,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -5825,9 +5874,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -5838,9 +5888,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -5922,9 +5973,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -5935,9 +5987,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -6015,9 +6068,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -6149,7 +6203,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 60.10503768920898
+          "value": 60.105037689208984
         },
         "Z": {
           "type": "float",
@@ -6191,9 +6245,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -6249,9 +6304,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -6262,9 +6318,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -6346,9 +6403,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -6359,9 +6417,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -6439,9 +6498,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -6569,11 +6629,11 @@
         },
         "X": {
           "type": "float",
-          "value": 50.68542098999023
+          "value": 50.685420989990234
         },
         "Y": {
           "type": "float",
-          "value": 60.95910263061523
+          "value": 60.959102630615234
         },
         "Z": {
           "type": "float",
@@ -6615,9 +6675,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -6673,9 +6734,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -6686,9 +6748,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -6770,9 +6833,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -6783,9 +6847,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -6863,9 +6928,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -7039,9 +7105,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -7097,9 +7164,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -7110,9 +7178,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -7194,9 +7263,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -7207,9 +7277,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -7287,9 +7358,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -7425,7 +7497,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 4.994669914245606
+          "value": 4.9946699142456055
         }
       },
       {
@@ -7463,9 +7535,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -7521,9 +7594,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -7534,9 +7608,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -7618,9 +7693,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -7631,9 +7707,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -7711,9 +7788,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -7887,9 +7965,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -7945,9 +8024,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -7958,9 +8038,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -8042,9 +8123,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -8055,9 +8137,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -8135,9 +8218,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -8265,7 +8349,7 @@
         },
         "X": {
           "type": "float",
-          "value": 60.74097061157227
+          "value": 60.740970611572266
         },
         "Y": {
           "type": "float",
@@ -8311,9 +8395,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -8369,9 +8454,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -8382,9 +8468,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -8466,9 +8553,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -8479,9 +8567,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -8559,9 +8648,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -8735,9 +8825,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -8793,9 +8884,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -8806,9 +8898,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -8890,9 +8983,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -8903,9 +8997,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -8983,9 +9078,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -9117,7 +9213,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 70.36428070068359
+          "value": 70.3642807006836
         },
         "Z": {
           "type": "float",
@@ -9159,9 +9255,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -9217,9 +9314,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -9230,9 +9328,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -9314,9 +9413,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -9327,9 +9427,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -9407,9 +9508,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -9583,9 +9685,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -9641,9 +9744,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -9654,9 +9758,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -9738,9 +9843,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -9751,9 +9857,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -9831,9 +9938,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -9961,7 +10069,7 @@
         },
         "X": {
           "type": "float",
-          "value": 57.73852157592773
+          "value": 57.738521575927734
         },
         "Y": {
           "type": "float",
@@ -10007,9 +10115,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -10065,9 +10174,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -10078,9 +10188,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -10162,9 +10273,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -10175,9 +10287,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -10255,9 +10368,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -10385,7 +10499,7 @@
         },
         "X": {
           "type": "float",
-          "value": 58.82275772094727
+          "value": 58.822757720947266
         },
         "Y": {
           "type": "float",
@@ -10431,9 +10545,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -10489,9 +10604,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -10502,9 +10618,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -10586,9 +10703,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -10599,9 +10717,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -10679,9 +10798,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -10813,7 +10933,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 69.34561157226563
+          "value": 69.34561157226562
         },
         "Z": {
           "type": "float",
@@ -10855,9 +10975,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -10913,9 +11034,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -10926,9 +11048,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -11010,9 +11133,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -11023,9 +11147,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -11103,9 +11228,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -11237,7 +11363,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 71.84975433349609
+          "value": 71.8497543334961
         },
         "Z": {
           "type": "float",
@@ -11279,9 +11405,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -11337,9 +11464,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -11350,9 +11478,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -11434,9 +11563,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -11447,9 +11577,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -11527,9 +11658,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -11703,9 +11835,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -11761,9 +11894,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -11774,9 +11908,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -11858,9 +11993,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -11871,9 +12007,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -11951,9 +12088,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -12081,7 +12219,7 @@
         },
         "X": {
           "type": "float",
-          "value": 50.43076324462891
+          "value": 50.430763244628906
         },
         "Y": {
           "type": "float",
@@ -12127,9 +12265,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -12185,9 +12324,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -12198,9 +12338,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -12282,9 +12423,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -12295,9 +12437,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -12375,9 +12518,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -12509,7 +12653,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 72.38181304931641
+          "value": 72.3818130493164
         },
         "Z": {
           "type": "float",
@@ -12551,9 +12695,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -12609,9 +12754,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -12622,9 +12768,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -12706,9 +12853,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -12719,9 +12867,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -12799,9 +12948,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -12975,9 +13125,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -13033,9 +13184,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -13046,9 +13198,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -13130,9 +13283,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -13143,9 +13297,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -13223,9 +13378,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -13357,7 +13513,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 70.99416351318359
+          "value": 70.9941635131836
         },
         "Z": {
           "type": "float",
@@ -13399,9 +13555,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -13457,9 +13614,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -13470,9 +13628,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -13554,9 +13713,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -13567,9 +13727,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -13647,9 +13808,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -13777,11 +13939,11 @@
         },
         "X": {
           "type": "float",
-          "value": 52.44454956054688
+          "value": 52.444549560546875
         },
         "Y": {
           "type": "float",
-          "value": 68.77835083007813
+          "value": 68.77835083007812
         },
         "Z": {
           "type": "float",
@@ -13823,9 +13985,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -13881,9 +14044,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -13894,9 +14058,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -13978,9 +14143,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -13991,9 +14157,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -14071,9 +14238,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -14201,11 +14369,11 @@
         },
         "X": {
           "type": "float",
-          "value": 54.10591888427734
+          "value": 54.105918884277344
         },
         "Y": {
           "type": "float",
-          "value": 70.72537231445313
+          "value": 70.72537231445312
         },
         "Z": {
           "type": "float",
@@ -14247,9 +14415,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -14305,9 +14474,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -14318,9 +14488,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -14402,9 +14573,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -14415,9 +14587,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -14495,9 +14668,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -14629,11 +14803,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 72.56570434570313
+          "value": 72.56570434570312
         },
         "Z": {
           "type": "float",
-          "value": 5.000926017761231
+          "value": 5.0009260177612305
         }
       },
       {
@@ -14671,9 +14845,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -14729,9 +14904,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -14742,9 +14918,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -14826,9 +15003,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -14839,9 +15017,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -14919,9 +15098,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -15057,7 +15237,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 5.382365226745606
+          "value": 5.3823652267456055
         }
       },
       {
@@ -15095,9 +15275,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -15153,9 +15334,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -15166,9 +15348,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -15250,9 +15433,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -15263,9 +15447,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -15343,9 +15528,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -15519,9 +15705,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -15577,9 +15764,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -15590,9 +15778,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -15674,9 +15863,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -15687,9 +15877,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -15767,9 +15958,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -15943,9 +16135,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -16001,9 +16194,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -16014,9 +16208,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -16098,9 +16293,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -16111,9 +16307,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -16191,9 +16388,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -16367,9 +16565,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68944,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68944
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -16425,9 +16624,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58566,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58566
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -16438,9 +16638,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13494,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13494
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -16522,9 +16723,10 @@
                 "value": 0
               },
               "DescIdentified": {
-                "id": 58565,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 58565
+                }
               },
               "Description": {
                 "type": "cexolocstring",
@@ -16535,9 +16737,10 @@
                 "value": 1
               },
               "LocalizedName": {
-                "id": 13493,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 13493
+                }
               },
               "ModelPart1": {
                 "type": "byte",
@@ -16615,9 +16818,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 78634,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 78634
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -16791,9 +16995,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68921,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68921
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -16840,9 +17045,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 9270,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 9270
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -16970,11 +17176,11 @@
         },
         "X": {
           "type": "float",
-          "value": 23.66611480712891
+          "value": 23.666114807128906
         },
         "Y": {
           "type": "float",
-          "value": 60.83400726318359
+          "value": 60.834007263183594
         },
         "Z": {
           "type": "float",
@@ -17016,9 +17222,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68921,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68921
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -17065,9 +17272,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 9270,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 9270
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -17195,15 +17403,15 @@
         },
         "X": {
           "type": "float",
-          "value": 21.79962348937988
+          "value": 21.799623489379883
         },
         "Y": {
           "type": "float",
-          "value": 60.82422256469727
+          "value": 60.824222564697266
         },
         "Z": {
           "type": "float",
-          "value": 2.980232238769531e-008
+          "value": 2.9802322387695312e-8
         }
       },
       {
@@ -17241,9 +17449,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14736,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 14736
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -17290,9 +17499,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5738,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5738
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -17420,7 +17630,7 @@
         },
         "X": {
           "type": "float",
-          "value": 28.06956291198731
+          "value": 28.069562911987305
         },
         "Y": {
           "type": "float",
@@ -17428,7 +17638,7 @@
         },
         "Z": {
           "type": "float",
-          "value": -3.725290298461914e-008
+          "value": -3.725290298461914e-8
         }
       },
       {
@@ -17466,9 +17676,10 @@
           "value": 15
         },
         "Description": {
-          "id": 68817,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68817
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -17515,9 +17726,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 68816,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68816
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -17691,9 +17903,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14609,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 14609
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -17740,9 +17953,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5791,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5791
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -17870,7 +18084,7 @@
         },
         "X": {
           "type": "float",
-          "value": 54.67763519287109
+          "value": 54.677635192871094
         },
         "Y": {
           "type": "float",
@@ -17916,10 +18130,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14533,
           "type": "cexolocstring",
           "value": {
-            "0": "A portal glows softly before you. You wonder where it leads."
+            "0": "A portal glows softly before you. You wonder where it leads.",
+            "id": 14533
           }
         },
         "DisarmDC": {
@@ -17967,10 +18181,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5670,
           "type": "cexolocstring",
           "value": {
-            "0": "Genesis Exit Portal"
+            "0": "Genesis Exit Portal",
+            "id": 5670
           }
         },
         "OnClick": {
@@ -18103,7 +18317,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 25.12516403198242
+          "value": 25.125164031982422
         },
         "Z": {
           "type": "float",
@@ -18146,9 +18360,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 68034,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 68034
+          }
         },
         "Looping": {
           "type": "byte",
@@ -18164,7 +18379,7 @@
         },
         "PitchVariation": {
           "type": "float",
-          "value": 0.2000000029802322
+          "value": 0.20000000298023224
         },
         "Positional": {
           "type": "byte",
@@ -18228,11 +18443,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 47.05260848999023
+          "value": 47.052608489990234
         },
         "ZPosition": {
           "type": "float",
-          "value": 6.509417057037354
+          "value": 6.5094170570373535
         }
       },
       {
@@ -18266,9 +18481,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 67998,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 67998
+          }
         },
         "Looping": {
           "type": "byte",
@@ -18284,7 +18500,7 @@
         },
         "PitchVariation": {
           "type": "float",
-          "value": 0.2000000029802322
+          "value": 0.20000000298023224
         },
         "Positional": {
           "type": "byte",
@@ -18407,9 +18623,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 67794,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 67794
+          }
         },
         "Looping": {
           "type": "byte",
@@ -18425,7 +18642,7 @@
         },
         "PitchVariation": {
           "type": "float",
-          "value": 0.2000000029802322
+          "value": 0.20000000298023224
         },
         "Positional": {
           "type": "byte",
@@ -18492,11 +18709,11 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 60.23028182983398
+          "value": 60.230281829833984
         },
         "YPosition": {
           "type": "float",
-          "value": 56.69518661499023
+          "value": 56.695186614990234
         },
         "ZPosition": {
           "type": "float",
@@ -18572,7 +18789,7 @@
         },
         "ZPosition": {
           "type": "float",
-          "value": 9.298324584960938e-006
+          "value": 0.000009298324584960938
         }
       },
       {
@@ -18619,7 +18836,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 32.41534042358398
+          "value": 32.415340423583984
         },
         "YOrientation": {
           "type": "float",
@@ -18627,7 +18844,7 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 48.59499359130859
+          "value": 48.594993591308594
         },
         "ZPosition": {
           "type": "float",
@@ -18690,7 +18907,7 @@
         },
         "ZPosition": {
           "type": "float",
-          "value": -4.470348358154297e-008
+          "value": -4.470348358154297e-8
         }
       },
       {
@@ -18808,7 +19025,7 @@
         },
         "ZPosition": {
           "type": "float",
-          "value": 9.804964065551758e-006
+          "value": 0.000009804964065551758
         }
       },
       {
@@ -18855,7 +19072,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 64.37526702880859
+          "value": 64.3752670288086
         },
         "YOrientation": {
           "type": "float",
@@ -18922,11 +19139,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 27.59383583068848
+          "value": 27.593835830688477
         },
         "ZPosition": {
           "type": "float",
-          "value": 0.02670013159513474
+          "value": 0.026700131595134735
         }
       },
       {
@@ -18985,7 +19202,7 @@
         },
         "ZPosition": {
           "type": "float",
-          "value": 1.192092895507813e-007
+          "value": 0.00000011920928955078125
         }
       }
     ]

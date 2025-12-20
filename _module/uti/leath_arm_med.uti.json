@@ -129,10 +129,10 @@
     "value": 3
   },
   "LocalizedName": {
-    "id": 12835,
     "type": "cexolocstring",
     "value": {
-      "0": "Leather Armor, Medium"
+      "0": "Leather Armor, Medium",
+      "id": 12835
     }
   },
   "Metal1Color": {

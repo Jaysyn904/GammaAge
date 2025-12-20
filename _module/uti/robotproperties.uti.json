@@ -37,10 +37,10 @@
     "value": 1
   },
   "LocalizedName": {
-    "id": 13156,
     "type": "cexolocstring",
     "value": {
-      "0": "Robot Properties"
+      "0": "Robot Properties",
+      "id": 13156
     }
   },
   "ModelPart1": {

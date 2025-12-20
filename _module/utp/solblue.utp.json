@@ -33,10 +33,10 @@
     "value": 15
   },
   "Description": {
-    "id": 14718,
     "type": "cexolocstring",
     "value": {
-      "0": "A searing shaft of blue light descends from some unseen place above."
+      "0": "A searing shaft of blue light descends from some unseen place above.",
+      "id": 14718
     }
   },
   "DisarmDC": {
@@ -84,10 +84,10 @@
     "value": 1
   },
   "LocName": {
-    "id": 14719,
     "type": "cexolocstring",
     "value": {
-      "0": "Starting Portal"
+      "0": "Starting Portal",
+      "id": 14719
     }
   },
   "OnClick": {

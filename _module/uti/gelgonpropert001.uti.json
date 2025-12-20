@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13165,
     "type": "cexolocstring",
     "value": {
-      "0": "Har Gon Properties"
+      "0": "Har Gon Properties",
+      "id": 13165
     }
   },
   "ModelPart1": {

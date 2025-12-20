@@ -37,10 +37,10 @@
     "value": 1
   },
   "LocalizedName": {
-    "id": 90608,
     "type": "cexolocstring",
     "value": {
-      "0": "Blight Buffet"
+      "0": "Blight Buffet",
+      "id": 90608
     }
   },
   "ModelPart1": {

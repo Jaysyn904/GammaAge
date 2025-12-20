@@ -248,9 +248,10 @@
                 "value": 7
               },
               "LocalizedName": {
-                "id": 12839,
                 "type": "cexolocstring",
-                "value": {}
+                "value": {
+                  "id": 12839
+                }
               },
               "Metal1Color": {
                 "type": "byte",
@@ -1048,15 +1049,15 @@
         },
         "YOrientation": {
           "type": "float",
-          "value": 0.0245428029447794
+          "value": 0.024542802944779396
         },
         "YPosition": {
           "type": "float",
-          "value": 11.43988609313965
+          "value": 11.439886093139648
         },
         "ZPosition": {
           "type": "float",
-          "value": -0.0002800226211547852
+          "value": -0.00028002262115478516
         }
       }
     ]
@@ -1080,7 +1081,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": -3.141560792922974
+          "value": -3.1415607929229736
         },
         "CloseLockDC": {
           "type": "byte",
@@ -1157,10 +1158,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5349,
           "type": "cexolocstring",
           "value": {
-            "0": "Main Exit"
+            "0": "Main Exit",
+            "id": 5349
           }
         },
         "OnClick": {
@@ -1300,7 +1301,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 1.748436773141293e-007
+          "value": 0.0000001748436773141293
         },
         "CloseLockDC": {
           "type": "byte",
@@ -1377,10 +1378,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5349,
           "type": "cexolocstring",
           "value": {
-            "0": "Back Door"
+            "0": "Back Door",
+            "id": 5349
           }
         },
         "OnClick": {
@@ -1497,7 +1498,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 24.23999977111816
+          "value": 24.239999771118164
         },
         "Z": {
           "type": "float",
@@ -1595,10 +1596,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5349,
           "type": "cexolocstring",
           "value": {
-            "0": "Door Up"
+            "0": "Door Up",
+            "id": 5349
           }
         },
         "OnClick": {
@@ -1715,7 +1716,7 @@
         },
         "Y": {
           "type": "float",
-          "value": 24.98999977111816
+          "value": 24.989999771118164
         },
         "Z": {
           "type": "float",
@@ -1770,10 +1771,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14593,
           "type": "cexolocstring",
           "value": {
-            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship."
+            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship.",
+            "id": 14593
           }
         },
         "DisarmDC": {
@@ -1821,10 +1822,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
           "value": {
-            "0": "Chair"
+            "0": "Chair",
+            "id": 5822
           }
         },
         "OnClick": {
@@ -1953,7 +1954,7 @@
         },
         "X": {
           "type": "float",
-          "value": 33.61202239990234
+          "value": 33.612022399902344
         },
         "Y": {
           "type": "float",
@@ -1999,10 +2000,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14593,
           "type": "cexolocstring",
           "value": {
-            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship."
+            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship.",
+            "id": 14593
           }
         },
         "DisarmDC": {
@@ -2050,10 +2051,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
           "value": {
-            "0": "Chair"
+            "0": "Chair",
+            "id": 5822
           }
         },
         "OnClick": {
@@ -2190,7 +2191,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 0.01512813568115234
+          "value": 0.015128135681152344
         }
       },
       {
@@ -2209,7 +2210,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 0.2454366981983185
+          "value": 0.24543669819831848
         },
         "BodyBag": {
           "type": "byte",
@@ -2228,10 +2229,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14593,
           "type": "cexolocstring",
           "value": {
-            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship."
+            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship.",
+            "id": 14593
           }
         },
         "DisarmDC": {
@@ -2279,10 +2280,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
           "value": {
-            "0": "Chair"
+            "0": "Chair",
+            "id": 5822
           }
         },
         "OnClick": {
@@ -2419,7 +2420,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0000095367431640625
         }
       },
       {
@@ -2457,10 +2458,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14593,
           "type": "cexolocstring",
           "value": {
-            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship."
+            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship.",
+            "id": 14593
           }
         },
         "DisarmDC": {
@@ -2508,10 +2509,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
           "value": {
-            "0": "Chair"
+            "0": "Chair",
+            "id": 5822
           }
         },
         "OnClick": {
@@ -2648,7 +2649,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 0.01652622222900391
+          "value": 0.016526222229003906
         }
       },
       {
@@ -2686,9 +2687,10 @@
           "value": 15
         },
         "Description": {
-          "id": 84163,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 84163
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -2735,9 +2737,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 83416,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 83416
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -2873,7 +2876,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-007
+          "value": 0.00000095367431640625
         }
       },
       {
@@ -2911,10 +2914,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14593,
           "type": "cexolocstring",
           "value": {
-            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship."
+            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship.",
+            "id": 14593
           }
         },
         "DisarmDC": {
@@ -2962,10 +2965,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
           "value": {
-            "0": "Chair"
+            "0": "Chair",
+            "id": 5822
           }
         },
         "OnClick": {
@@ -3094,7 +3097,7 @@
         },
         "X": {
           "type": "float",
-          "value": 26.05856513977051
+          "value": 26.058565139770508
         },
         "Y": {
           "type": "float",
@@ -3102,7 +3105,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0000095367431640625
         }
       },
       {
@@ -3121,7 +3124,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": -1.86531388759613
+          "value": -1.8653138875961304
         },
         "BodyBag": {
           "type": "byte",
@@ -3140,10 +3143,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14593,
           "type": "cexolocstring",
           "value": {
-            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship."
+            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship.",
+            "id": 14593
           }
         },
         "DisarmDC": {
@@ -3191,10 +3194,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
           "value": {
-            "0": "Chair"
+            "0": "Chair",
+            "id": 5822
           }
         },
         "OnClick": {
@@ -3323,7 +3326,7 @@
         },
         "X": {
           "type": "float",
-          "value": 27.93687438964844
+          "value": 27.936874389648438
         },
         "Y": {
           "type": "float",
@@ -3331,7 +3334,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0000095367431640625
         }
       },
       {
@@ -3369,10 +3372,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14593,
           "type": "cexolocstring",
           "value": {
-            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship."
+            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship.",
+            "id": 14593
           }
         },
         "DisarmDC": {
@@ -3420,10 +3423,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
           "value": {
-            "0": "Chair"
+            "0": "Chair",
+            "id": 5822
           }
         },
         "OnClick": {
@@ -3552,15 +3555,15 @@
         },
         "X": {
           "type": "float",
-          "value": 25.5960578918457
+          "value": 25.596057891845703
         },
         "Y": {
           "type": "float",
-          "value": 4.161631584167481
+          "value": 4.1616315841674805
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0000095367431640625
         }
       },
       {
@@ -3598,10 +3601,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14593,
           "type": "cexolocstring",
           "value": {
-            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship."
+            "0": "It is a simple chair but the grace of its lines speaks to the quality of its craftmanship.",
+            "id": 14593
           }
         },
         "DisarmDC": {
@@ -3649,10 +3652,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5822,
           "type": "cexolocstring",
           "value": {
-            "0": "Chair"
+            "0": "Chair",
+            "id": 5822
           }
         },
         "OnClick": {
@@ -3781,7 +3784,7 @@
         },
         "X": {
           "type": "float",
-          "value": 24.20881843566895
+          "value": 24.208818435668945
         },
         "Y": {
           "type": "float",
@@ -3789,7 +3792,7 @@
         },
         "Z": {
           "type": "float",
-          "value": 9.5367431640625e-006
+          "value": 0.0000095367431640625
         }
       },
       {
@@ -4008,11 +4011,11 @@
         },
         "X": {
           "type": "float",
-          "value": 29.35725784301758
+          "value": 29.357257843017578
         },
         "Y": {
           "type": "float",
-          "value": 11.43533039093018
+          "value": 11.435330390930176
         },
         "Z": {
           "type": "float",
@@ -4035,7 +4038,7 @@
         },
         "Bearing": {
           "type": "float",
-          "value": 1.59533965587616
+          "value": 1.5953396558761597
         },
         "BodyBag": {
           "type": "byte",
@@ -4054,9 +4057,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14739,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 14739
+          }
         },
         "DisarmDC": {
           "type": "byte",
@@ -4103,9 +4107,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 111255,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 111255
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -4237,11 +4242,11 @@
         },
         "Y": {
           "type": "float",
-          "value": 10.92751884460449
+          "value": 10.927518844604492
         },
         "Z": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -4279,10 +4284,10 @@
           "value": 15
         },
         "Description": {
-          "id": 14663,
           "type": "cexolocstring",
           "value": {
-            "0": "You can almost taste the hearty ale within the cask."
+            "0": "You can almost taste the hearty ale within the cask.",
+            "id": 14663
           }
         },
         "DisarmDC": {
@@ -4330,9 +4335,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 5714,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 5714
+          }
         },
         "OnClick": {
           "type": "resref",
@@ -4460,7 +4466,7 @@
         },
         "X": {
           "type": "float",
-          "value": 3.053919315338135
+          "value": 3.0539193153381348
         },
         "Y": {
           "type": "float",
@@ -4507,9 +4513,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 67793,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 67793
+          }
         },
         "Looping": {
           "type": "byte",
@@ -4596,11 +4603,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 6.426829338073731
+          "value": 6.4268293380737305
         },
         "ZPosition": {
           "type": "float",
-          "value": 2.250001192092896
+          "value": 2.2500011920928955
         }
       },
       {
@@ -4634,9 +4641,10 @@
           "value": 5000
         },
         "LocName": {
-          "id": 67826,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 67826
+          }
         },
         "Looping": {
           "type": "byte",
@@ -4652,7 +4660,7 @@
         },
         "PitchVariation": {
           "type": "float",
-          "value": 0.2000000029802322
+          "value": 0.20000000298023224
         },
         "Positional": {
           "type": "byte",
@@ -4758,11 +4766,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 2.416299104690552
+          "value": 2.4162991046905518
         },
         "ZPosition": {
           "type": "float",
-          "value": 1.500000953674316
+          "value": 1.5000009536743164
         }
       },
       {
@@ -4796,9 +4804,10 @@
           "value": 0
         },
         "LocName": {
-          "id": 67855,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 67855
+          }
         },
         "Looping": {
           "type": "byte",
@@ -4878,7 +4887,7 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 27.01031112670898
+          "value": 27.010311126708984
         },
         "ZPosition": {
           "type": "float",
@@ -4993,9 +5002,10 @@
                       "value": 1
                     },
                     "LocalizedName": {
-                      "id": 180,
                       "type": "cexolocstring",
-                      "value": {}
+                      "value": {
+                        "id": 180
+                      }
                     },
                     "ModelPart1": {
                       "type": "byte",
@@ -5109,7 +5119,7 @@
         },
         "XPosition": {
           "type": "float",
-          "value": 2.874224424362183
+          "value": 2.8742244243621826
         },
         "YOrientation": {
           "type": "float",
@@ -5117,11 +5127,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 15.90747928619385
+          "value": 15.907479286193848
         },
         "ZPosition": {
           "type": "float",
-          "value": -0.0002800226211547852
+          "value": -0.00028002262115478516
         }
       }
     ]
@@ -5152,10 +5162,10 @@
           "value": ""
         },
         "LocalizedName": {
-          "id": 14817,
           "type": "cexolocstring",
           "value": {
-            "0": "Respawn Location"
+            "0": "Respawn Location",
+            "id": 14817
           }
         },
         "MapNote": {
@@ -5176,11 +5186,11 @@
         },
         "XOrientation": {
           "type": "float",
-          "value": -5.157785835763207e-006
+          "value": -0.000005157785835763207
         },
         "XPosition": {
           "type": "float",
-          "value": 16.56000137329102
+          "value": 16.560001373291016
         },
         "YOrientation": {
           "type": "float",
@@ -5188,11 +5198,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 15.8717794418335
+          "value": 15.871779441833496
         },
         "ZPosition": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       },
       {
@@ -5214,9 +5224,10 @@
           "value": ""
         },
         "LocalizedName": {
-          "id": 14817,
           "type": "cexolocstring",
-          "value": {}
+          "value": {
+            "id": 14817
+          }
         },
         "MapNote": {
           "type": "cexolocstring",
@@ -5248,11 +5259,11 @@
         },
         "YPosition": {
           "type": "float",
-          "value": 15.8717794418335
+          "value": 15.871779441833496
         },
         "ZPosition": {
           "type": "float",
-          "value": -5.7220458984375e-006
+          "value": -0.0000057220458984375
         }
       }
     ]

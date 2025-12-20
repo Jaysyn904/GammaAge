@@ -61,10 +61,10 @@
     "value": ""
   },
   "Description": {
-    "id": 86780,
     "type": "cexolocstring",
     "value": {
-      "0": ""
+      "0": "",
+      "id": 86780
     }
   },
   "Dex": {
@@ -104,10 +104,10 @@
     ]
   },
   "FirstName": {
-    "id": 84439,
     "type": "cexolocstring",
     "value": {
-      "0": "Indie"
+      "0": "Indie",
+      "id": 84439
     }
   },
   "fortbonus": {

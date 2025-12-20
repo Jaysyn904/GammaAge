@@ -129,10 +129,10 @@
     "value": 11
   },
   "LocalizedName": {
-    "id": 12840,
     "type": "cexolocstring",
     "value": {
-      "0": "Hide Armor, Large"
+      "0": "Hide Armor, Large",
+      "id": 12840
     }
   },
   "Metal1Color": {

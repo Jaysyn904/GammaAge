@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13265,
     "type": "cexolocstring",
     "value": {
-      "0": "Screamer Claw"
+      "0": "Screamer Claw",
+      "id": 13265
     }
   },
   "ModelPart1": {

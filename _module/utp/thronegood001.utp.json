@@ -33,10 +33,10 @@
     "value": 15
   },
   "Description": {
-    "id": 14742,
     "type": "cexolocstring",
     "value": {
-      "0": "Whether by magic or the weight of history, the gold-seated throne exudes confidence and authority. Wise are the rulers who have called this seat their own."
+      "0": "Whether by magic or the weight of history, the gold-seated throne exudes confidence and authority. Wise are the rulers who have called this seat their own.",
+      "id": 14742
     }
   },
   "DisarmDC": {
@@ -84,10 +84,10 @@
     "value": 0
   },
   "LocName": {
-    "id": 14741,
     "type": "cexolocstring",
     "value": {
-      "0": "Throne - Good"
+      "0": "Throne - Good",
+      "id": 14741
     }
   },
   "OnClick": {

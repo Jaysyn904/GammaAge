@@ -109,9 +109,10 @@
     "value": 0
   },
   "DescIdentified": {
-    "id": 13776,
     "type": "cexolocstring",
-    "value": {}
+    "value": {
+      "id": 13776
+    }
   },
   "Description": {
     "type": "cexolocstring",
@@ -130,10 +131,10 @@
     "value": 37
   },
   "LocalizedName": {
-    "id": 91062,
     "type": "cexolocstring",
     "value": {
-      "0": "Sreelon Cyborg Half Plate"
+      "0": "Sreelon Cyborg Half Plate",
+      "id": 91062
     }
   },
   "Metal1Color": {

@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13232,
     "type": "cexolocstring",
     "value": {
-      "0": "Albilope Gore"
+      "0": "Albilope Gore",
+      "id": 13232
     }
   },
   "ModelPart1": {

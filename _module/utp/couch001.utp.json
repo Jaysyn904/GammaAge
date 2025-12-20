@@ -33,10 +33,10 @@
     "value": 15
   },
   "Description": {
-    "id": 14606,
     "type": "cexolocstring",
     "value": {
-      "0": "The sofa seems warm and inviting, perfect for a short nap."
+      "0": "The sofa seems warm and inviting, perfect for a short nap.",
+      "id": 14606
     }
   },
   "DisarmDC": {
@@ -84,10 +84,10 @@
     "value": 0
   },
   "LocName": {
-    "id": 5823,
     "type": "cexolocstring",
     "value": {
-      "0": "Couch"
+      "0": "Couch",
+      "id": 5823
     }
   },
   "OnClick": {

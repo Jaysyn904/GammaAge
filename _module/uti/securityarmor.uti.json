@@ -129,10 +129,10 @@
     "value": 22
   },
   "LocalizedName": {
-    "id": 181,
     "type": "cexolocstring",
     "value": {
-      "0": "Security Armor"
+      "0": "Security Armor",
+      "id": 181
     }
   },
   "Metal1Color": {

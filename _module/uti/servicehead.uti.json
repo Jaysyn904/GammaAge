@@ -53,10 +53,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 84262,
     "type": "cexolocstring",
     "value": {
-      "0": "Service Bot Head"
+      "0": "Service Bot Head",
+      "id": 84262
     }
   },
   "Metal1Color": {

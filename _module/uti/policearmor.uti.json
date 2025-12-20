@@ -129,10 +129,10 @@
     "value": 36
   },
   "LocalizedName": {
-    "id": 181,
     "type": "cexolocstring",
     "value": {
-      "0": "Police Armor"
+      "0": "Police Armor",
+      "id": 181
     }
   },
   "Metal1Color": {

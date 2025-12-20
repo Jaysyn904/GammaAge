@@ -37,10 +37,10 @@
     "value": 1
   },
   "LocalizedName": {
-    "id": 13485,
     "type": "cexolocstring",
     "value": {
-      "0": "Glow Ring"
+      "0": "Glow Ring",
+      "id": 13485
     }
   },
   "ModelPart1": {

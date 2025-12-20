@@ -37,10 +37,10 @@
     "value": 1
   },
   "LocalizedName": {
-    "id": 13248,
     "type": "cexolocstring",
     "value": {
-      "0": "Cal-Then Bite"
+      "0": "Cal-Then Bite",
+      "id": 13248
     }
   },
   "ModelPart1": {

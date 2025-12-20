@@ -33,9 +33,10 @@
     "value": 0
   },
   "DescIdentified": {
-    "id": 13807,
     "type": "cexolocstring",
-    "value": {}
+    "value": {
+      "id": 13807
+    }
   },
   "Description": {
     "type": "cexolocstring",
@@ -54,10 +55,10 @@
     "value": 12
   },
   "LocalizedName": {
-    "id": 13806,
     "type": "cexolocstring",
     "value": {
-      "0": "Dabber Cloak"
+      "0": "Dabber Cloak",
+      "id": 13806
     }
   },
   "Metal1Color": {

@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13165,
     "type": "cexolocstring",
     "value": {
-      "0": "Fel Gon Properties"
+      "0": "Fel Gon Properties",
+      "id": 13165
     }
   },
   "ModelPart1": {

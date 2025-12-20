@@ -25,10 +25,10 @@
     "value": 0
   },
   "DescIdentified": {
-    "id": 58558,
     "type": "cexolocstring",
     "value": {
-      "0": "Supplies allowing you to rest."
+      "0": "Supplies allowing you to rest.",
+      "id": 58558
     }
   },
   "Description": {
@@ -42,10 +42,10 @@
     "value": 1
   },
   "LocalizedName": {
-    "id": 13378,
     "type": "cexolocstring",
     "value": {
-      "0": "Resting Supplies"
+      "0": "Resting Supplies",
+      "id": 13378
     }
   },
   "ModelPart1": {

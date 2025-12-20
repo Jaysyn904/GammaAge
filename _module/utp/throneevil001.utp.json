@@ -33,10 +33,10 @@
     "value": 15
   },
   "Description": {
-    "id": 14740,
     "type": "cexolocstring",
     "value": {
-      "0": "The high-backed throne looms out of the shadows, drawing your attention. Something in the design of it fills your heart with dread."
+      "0": "The high-backed throne looms out of the shadows, drawing your attention. Something in the design of it fills your heart with dread.",
+      "id": 14740
     }
   },
   "DisarmDC": {
@@ -84,10 +84,10 @@
     "value": 0
   },
   "LocName": {
-    "id": 14741,
     "type": "cexolocstring",
     "value": {
-      "0": "Throne - Evil"
+      "0": "Throne - Evil",
+      "id": 14741
     }
   },
   "OnClick": {

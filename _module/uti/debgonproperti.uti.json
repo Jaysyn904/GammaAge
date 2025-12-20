@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13165,
     "type": "cexolocstring",
     "value": {
-      "0": "Deb Gon Properties"
+      "0": "Deb Gon Properties",
+      "id": 13165
     }
   },
   "ModelPart1": {

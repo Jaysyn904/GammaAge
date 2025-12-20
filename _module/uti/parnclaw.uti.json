@@ -37,10 +37,10 @@
     "value": 1
   },
   "LocalizedName": {
-    "id": 13275,
     "type": "cexolocstring",
     "value": {
-      "0": "Parn Claw"
+      "0": "Parn Claw",
+      "id": 13275
     }
   },
   "ModelPart1": {

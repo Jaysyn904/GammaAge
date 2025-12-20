@@ -129,10 +129,10 @@
     "value": 21
   },
   "LocalizedName": {
-    "id": 184,
     "type": "cexolocstring",
     "value": {
-      "0": "Chainmail, Medium"
+      "0": "Chainmail, Medium",
+      "id": 184
     }
   },
   "Metal1Color": {

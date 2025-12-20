@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 90569,
     "type": "cexolocstring",
     "value": {
-      "0": "Tsorsut Properties"
+      "0": "Tsorsut Properties",
+      "id": 90569
     }
   },
   "ModelPart1": {

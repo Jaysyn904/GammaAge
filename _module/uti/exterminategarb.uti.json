@@ -129,10 +129,10 @@
     "value": 23
   },
   "LocalizedName": {
-    "id": 12918,
     "type": "cexolocstring",
     "value": {
-      "0": "Exterminator's Garb"
+      "0": "Exterminator's Garb",
+      "id": 12918
     }
   },
   "Metal1Color": {

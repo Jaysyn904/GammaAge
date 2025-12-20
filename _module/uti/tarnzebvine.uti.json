@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13274,
     "type": "cexolocstring",
     "value": {
-      "0": "Tarn Zeb Vine"
+      "0": "Tarn Zeb Vine",
+      "id": 13274
     }
   },
   "ModelPart1": {

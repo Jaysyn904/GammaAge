@@ -131,10 +131,10 @@
     "value": 14
   },
   "LocalizedName": {
-    "id": 12843,
     "type": "cexolocstring",
     "value": {
-      "0": "Banded Mail, Medium"
+      "0": "Banded Mail, Medium",
+      "id": 12843
     }
   },
   "Metal1Color": {

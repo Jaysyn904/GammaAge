@@ -37,10 +37,10 @@
     "value": 0
   },
   "LocalizedName": {
-    "id": 13165,
     "type": "cexolocstring",
     "value": {
-      "0": "Sergon Properties"
+      "0": "Sergon Properties",
+      "id": 13165
     }
   },
   "ModelPart1": {
